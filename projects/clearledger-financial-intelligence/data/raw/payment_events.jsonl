@@ -1,0 +1,372 @@
+{"EventID": "EVT00001", "EventTime": "2026-12-01T14:00:20Z", "ReceivedTime": "2026-12-01T14:00:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 164817, "LatencyMs": 370}
+{"EventID": "EVT00002", "EventTime": "2026-12-01T14:00:40Z", "ReceivedTime": "2026-12-01T14:00:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 54973, "LatencyMs": 330}
+{"EventID": "EVT00003", "EventTime": "2026-12-01T14:01:00Z", "ReceivedTime": "2026-12-01T14:01:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 150232, "LatencyMs": 398}
+{"EventID": "EVT00004", "EventTime": "2026-12-01T14:01:20Z", "ReceivedTime": "2026-12-01T14:01:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 101079, "LatencyMs": 179}
+{"EventID": "EVT00005", "EventTime": "2026-12-01T14:01:40Z", "ReceivedTime": "2026-12-01T14:01:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 162026, "LatencyMs": 344}
+{"EventID": "EVT00006", "EventTime": "2026-12-01T14:02:00Z", "ReceivedTime": "2026-12-01T14:02:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 155780, "LatencyMs": 592}
+{"EventID": "EVT00007", "EventTime": "2026-12-01T14:02:20Z", "ReceivedTime": "2026-12-01T14:02:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 82770, "LatencyMs": 517}
+{"EventID": "EVT00008", "EventTime": "2026-12-01T14:02:40Z", "ReceivedTime": "2026-12-01T14:02:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 145884, "LatencyMs": 592}
+{"EventID": "EVT00009", "EventTime": "2026-12-01T14:03:00Z", "ReceivedTime": "2026-12-01T14:03:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 95362, "LatencyMs": 619}
+{"EventID": "EVT00010", "EventTime": "2026-12-01T14:03:20Z", "ReceivedTime": "2026-12-01T14:03:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 165643, "LatencyMs": 512}
+{"EventID": "EVT00011", "EventTime": "2026-12-01T14:03:40Z", "ReceivedTime": "2026-12-01T14:03:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 56864, "LatencyMs": 635}
+{"EventID": "EVT00000", "EventTime": "2026-12-01T14:00:00Z", "ReceivedTime": "2026-12-01T14:04:00Z", "Channel": "In person", "Status": "Captured", "AmountCents": 122809, "LatencyMs": 437}
+{"EventID": "EVT00000", "EventTime": "2026-12-01T14:00:00Z", "ReceivedTime": "2026-12-01T14:04:00Z", "Channel": "In person", "Status": "Captured", "AmountCents": 122809, "LatencyMs": 437}
+{"EventID": "EVT00012", "EventTime": "2026-12-01T14:04:00Z", "ReceivedTime": "2026-12-01T14:04:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 17603, "LatencyMs": 150}
+{"EventID": "EVT00013", "EventTime": "2026-12-01T14:04:20Z", "ReceivedTime": "2026-12-01T14:04:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 143023, "LatencyMs": 396}
+{"EventID": "EVT00014", "EventTime": "2026-12-01T14:04:40Z", "ReceivedTime": "2026-12-01T14:04:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 42768, "LatencyMs": 583}
+{"EventID": "EVT00015", "EventTime": "2026-12-01T14:05:00Z", "ReceivedTime": "2026-12-01T14:05:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 127408, "LatencyMs": 143}
+{"EventID": "EVT00016", "EventTime": "2026-12-01T14:05:20Z", "ReceivedTime": "2026-12-01T14:05:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 51277, "LatencyMs": 610}
+{"EventID": "EVT00017", "EventTime": "2026-12-01T14:05:40Z", "ReceivedTime": "2026-12-01T14:05:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 164986, "LatencyMs": 629}
+{"EventID": "EVT00018", "EventTime": "2026-12-01T14:06:00Z", "ReceivedTime": "2026-12-01T14:06:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 143653, "LatencyMs": 607}
+{"EventID": "EVT00019", "EventTime": "2026-12-01T14:06:20Z", "ReceivedTime": "2026-12-01T14:06:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 113147, "LatencyMs": 276}
+{"EventID": "EVT00020", "EventTime": "2026-12-01T14:06:40Z", "ReceivedTime": "2026-12-01T14:06:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 119348, "LatencyMs": 495}
+{"EventID": "EVT00021", "EventTime": "2026-12-01T14:07:00Z", "ReceivedTime": "2026-12-01T14:07:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 41910, "LatencyMs": 261}
+{"EventID": "EVT00022", "EventTime": "2026-12-01T14:07:20Z", "ReceivedTime": "2026-12-01T14:07:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 47766, "LatencyMs": 636}
+{"EventID": "EVT00023", "EventTime": "2026-12-01T14:07:40Z", "ReceivedTime": "2026-12-01T14:07:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 23284, "LatencyMs": 345}
+{"EventID": "EVT00024", "EventTime": "2026-12-01T14:08:00Z", "ReceivedTime": "2026-12-01T14:08:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 83445, "LatencyMs": 520}
+{"EventID": "EVT00025", "EventTime": "2026-12-01T14:08:20Z", "ReceivedTime": "2026-12-01T14:08:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 66545, "LatencyMs": 490}
+{"EventID": "EVT00026", "EventTime": "2026-12-01T14:08:40Z", "ReceivedTime": "2026-12-01T14:08:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 145923, "LatencyMs": 576}
+{"EventID": "EVT00027", "EventTime": "2026-12-01T14:09:00Z", "ReceivedTime": "2026-12-01T14:09:02Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 175664, "LatencyMs": 244}
+{"EventID": "EVT00028", "EventTime": "2026-12-01T14:09:20Z", "ReceivedTime": "2026-12-01T14:09:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 179158, "LatencyMs": 504}
+{"EventID": "EVT00029", "EventTime": "2026-12-01T14:09:40Z", "ReceivedTime": "2026-12-01T14:09:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 33073, "LatencyMs": 351}
+{"EventID": "EVT00030", "EventTime": "2026-12-01T14:10:00Z", "ReceivedTime": "2026-12-01T14:10:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 165147, "LatencyMs": 367}
+{"EventID": "EVT00031", "EventTime": "2026-12-01T14:10:20Z", "ReceivedTime": "2026-12-01T14:10:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 66852, "LatencyMs": 262}
+{"EventID": "EVT00031", "EventTime": "2026-12-01T14:10:20Z", "ReceivedTime": "2026-12-01T14:10:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 66852, "LatencyMs": 262}
+{"EventID": "EVT00032", "EventTime": "2026-12-01T14:10:40Z", "ReceivedTime": "2026-12-01T14:10:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 11139, "LatencyMs": 501}
+{"EventID": "EVT00033", "EventTime": "2026-12-01T14:11:00Z", "ReceivedTime": "2026-12-01T14:11:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 48628, "LatencyMs": 465}
+{"EventID": "EVT00034", "EventTime": "2026-12-01T14:11:20Z", "ReceivedTime": "2026-12-01T14:11:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 160649, "LatencyMs": 367}
+{"EventID": "EVT00035", "EventTime": "2026-12-01T14:11:40Z", "ReceivedTime": "2026-12-01T14:11:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 137680, "LatencyMs": 453}
+{"EventID": "EVT00036", "EventTime": "2026-12-01T14:12:00Z", "ReceivedTime": "2026-12-01T14:12:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 66168, "LatencyMs": 641}
+{"EventID": "EVT00037", "EventTime": "2026-12-01T14:12:20Z", "ReceivedTime": "2026-12-01T14:12:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 12439, "LatencyMs": 301}
+{"EventID": "EVT00038", "EventTime": "2026-12-01T14:12:40Z", "ReceivedTime": "2026-12-01T14:12:42Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 8647, "LatencyMs": 645}
+{"EventID": "EVT00039", "EventTime": "2026-12-01T14:13:00Z", "ReceivedTime": "2026-12-01T14:13:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 164266, "LatencyMs": 151}
+{"EventID": "EVT00040", "EventTime": "2026-12-01T14:13:20Z", "ReceivedTime": "2026-12-01T14:13:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 99082, "LatencyMs": 463}
+{"EventID": "EVT00041", "EventTime": "2026-12-01T14:13:40Z", "ReceivedTime": "2026-12-01T14:13:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 48525, "LatencyMs": 496}
+{"EventID": "EVT00042", "EventTime": "2026-12-01T14:14:00Z", "ReceivedTime": "2026-12-01T14:14:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 158939, "LatencyMs": 401}
+{"EventID": "EVT00043", "EventTime": "2026-12-01T14:14:20Z", "ReceivedTime": "2026-12-01T14:14:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 171010, "LatencyMs": 602}
+{"EventID": "EVT00044", "EventTime": "2026-12-01T14:14:40Z", "ReceivedTime": "2026-12-01T14:14:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 48273, "LatencyMs": 462}
+{"EventID": "EVT00045", "EventTime": "2026-12-01T14:15:00Z", "ReceivedTime": "2026-12-01T14:15:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 68259, "LatencyMs": 439}
+{"EventID": "EVT00046", "EventTime": "2026-12-01T14:15:20Z", "ReceivedTime": "2026-12-01T14:15:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 168736, "LatencyMs": 581}
+{"EventID": "EVT00048", "EventTime": "2026-12-01T14:16:00Z", "ReceivedTime": "2026-12-01T14:16:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 61219, "LatencyMs": 573}
+{"EventID": "EVT00049", "EventTime": "2026-12-01T14:16:20Z", "ReceivedTime": "2026-12-01T14:16:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 2566, "LatencyMs": 451}
+{"EventID": "EVT00050", "EventTime": "2026-12-01T14:16:40Z", "ReceivedTime": "2026-12-01T14:16:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 155123, "LatencyMs": 541}
+{"EventID": "EVT00051", "EventTime": "2026-12-01T14:17:00Z", "ReceivedTime": "2026-12-01T14:17:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 68073, "LatencyMs": 519}
+{"EventID": "EVT00052", "EventTime": "2026-12-01T14:17:20Z", "ReceivedTime": "2026-12-01T14:17:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 96115, "LatencyMs": 352}
+{"EventID": "EVT00053", "EventTime": "2026-12-01T14:17:40Z", "ReceivedTime": "2026-12-01T14:17:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 31234, "LatencyMs": 415}
+{"EventID": "EVT00054", "EventTime": "2026-12-01T14:18:00Z", "ReceivedTime": "2026-12-01T14:18:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 8680, "LatencyMs": 139}
+{"EventID": "EVT00055", "EventTime": "2026-12-01T14:18:20Z", "ReceivedTime": "2026-12-01T14:18:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 114228, "LatencyMs": 600}
+{"EventID": "EVT00056", "EventTime": "2026-12-01T14:18:40Z", "ReceivedTime": "2026-12-01T14:18:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 129792, "LatencyMs": 94}
+{"EventID": "EVT00057", "EventTime": "2026-12-01T14:19:00Z", "ReceivedTime": "2026-12-01T14:19:02Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 95108, "LatencyMs": 428}
+{"EventID": "EVT00058", "EventTime": "2026-12-01T14:19:20Z", "ReceivedTime": "2026-12-01T14:19:22Z", "Channel": "In person", "Status": "Declined", "AmountCents": 117171, "LatencyMs": 499}
+{"EventID": "EVT00047", "EventTime": "2026-12-01T14:15:40Z", "ReceivedTime": "2026-12-01T14:19:40Z", "Channel": "In person", "Status": "Captured", "AmountCents": 81303, "LatencyMs": 98}
+{"EventID": "EVT00059", "EventTime": "2026-12-01T14:19:40Z", "ReceivedTime": "2026-12-01T14:19:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 18798, "LatencyMs": 180}
+{"EventID": "EVT00060", "EventTime": "2026-12-01T14:20:00Z", "ReceivedTime": "2026-12-01T14:20:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 100499, "LatencyMs": 353}
+{"EventID": "EVT00061", "EventTime": "2026-12-01T14:20:20Z", "ReceivedTime": "2026-12-01T14:20:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 157470, "LatencyMs": 171}
+{"EventID": "EVT00062", "EventTime": "2026-12-01T14:20:40Z", "ReceivedTime": "2026-12-01T14:20:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 136178, "LatencyMs": 521}
+{"EventID": "EVT00062", "EventTime": "2026-12-01T14:20:40Z", "ReceivedTime": "2026-12-01T14:20:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 136178, "LatencyMs": 521}
+{"EventID": "EVT00063", "EventTime": "2026-12-01T14:21:00Z", "ReceivedTime": "2026-12-01T14:21:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 45265, "LatencyMs": 593}
+{"EventID": "EVT00064", "EventTime": "2026-12-01T14:21:20Z", "ReceivedTime": "2026-12-01T14:21:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 85171, "LatencyMs": 280}
+{"EventID": "EVT00065", "EventTime": "2026-12-01T14:21:40Z", "ReceivedTime": "2026-12-01T14:21:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 177875, "LatencyMs": 528}
+{"EventID": "EVT00066", "EventTime": "2026-12-01T14:22:00Z", "ReceivedTime": "2026-12-01T14:22:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 176945, "LatencyMs": 645}
+{"EventID": "EVT00067", "EventTime": "2026-12-01T14:22:20Z", "ReceivedTime": "2026-12-01T14:22:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 168061, "LatencyMs": 262}
+{"EventID": "EVT00068", "EventTime": "2026-12-01T14:22:40Z", "ReceivedTime": "2026-12-01T14:22:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 162013, "LatencyMs": 450}
+{"EventID": "EVT00069", "EventTime": "2026-12-01T14:23:00Z", "ReceivedTime": "2026-12-01T14:23:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 99130, "LatencyMs": 377}
+{"EventID": "EVT00070", "EventTime": "2026-12-01T14:23:20Z", "ReceivedTime": "2026-12-01T14:23:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 164073, "LatencyMs": 140}
+{"EventID": "EVT00071", "EventTime": "2026-12-01T14:23:40Z", "ReceivedTime": "2026-12-01T14:23:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 4962, "LatencyMs": 553}
+{"EventID": "EVT00072", "EventTime": "2026-12-01T14:24:00Z", "ReceivedTime": "2026-12-01T14:24:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 96510, "LatencyMs": 310}
+{"EventID": "EVT00073", "EventTime": "2026-12-01T14:24:20Z", "ReceivedTime": "2026-12-01T14:24:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 26317, "LatencyMs": 486}
+{"EventID": "EVT00074", "EventTime": "2026-12-01T14:24:40Z", "ReceivedTime": "2026-12-01T14:24:42Z", "Channel": "In person", "Status": "Declined", "AmountCents": 85843, "LatencyMs": 608}
+{"EventID": "EVT00075", "EventTime": "2026-12-01T14:25:00Z", "ReceivedTime": "2026-12-01T14:25:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 16888, "LatencyMs": 142}
+{"EventID": "EVT00076", "EventTime": "2026-12-01T14:25:20Z", "ReceivedTime": "2026-12-01T14:25:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 91747, "LatencyMs": 611}
+{"EventID": "EVT00077", "EventTime": "2026-12-01T14:25:40Z", "ReceivedTime": "2026-12-01T14:25:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 103626, "LatencyMs": 406}
+{"EventID": "EVT00078", "EventTime": "2026-12-01T14:26:00Z", "ReceivedTime": "2026-12-01T14:26:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 87769, "LatencyMs": 618}
+{"EventID": "EVT00079", "EventTime": "2026-12-01T14:26:20Z", "ReceivedTime": "2026-12-01T14:26:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 133245, "LatencyMs": 530}
+{"EventID": "EVT00080", "EventTime": "2026-12-01T14:26:40Z", "ReceivedTime": "2026-12-01T14:26:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 173455, "LatencyMs": 204}
+{"EventID": "EVT00081", "EventTime": "2026-12-01T14:27:00Z", "ReceivedTime": "2026-12-01T14:27:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 96548, "LatencyMs": 564}
+{"EventID": "EVT00082", "EventTime": "2026-12-01T14:27:20Z", "ReceivedTime": "2026-12-01T14:27:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 127351, "LatencyMs": 235}
+{"EventID": "EVT00083", "EventTime": "2026-12-01T14:27:40Z", "ReceivedTime": "2026-12-01T14:27:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 62232, "LatencyMs": 318}
+{"EventID": "EVT00084", "EventTime": "2026-12-01T14:28:00Z", "ReceivedTime": "2026-12-01T14:28:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 117281, "LatencyMs": 152}
+{"EventID": "EVT00085", "EventTime": "2026-12-01T14:28:20Z", "ReceivedTime": "2026-12-01T14:28:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 139886, "LatencyMs": 571}
+{"EventID": "EVT00086", "EventTime": "2026-12-01T14:28:40Z", "ReceivedTime": "2026-12-01T14:28:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 47927, "LatencyMs": 435}
+{"EventID": "EVT00087", "EventTime": "2026-12-01T14:29:00Z", "ReceivedTime": "2026-12-01T14:29:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 145950, "LatencyMs": 257}
+{"EventID": "EVT00088", "EventTime": "2026-12-01T14:29:20Z", "ReceivedTime": "2026-12-01T14:29:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 107117, "LatencyMs": 191}
+{"EventID": "EVT00089", "EventTime": "2026-12-01T14:29:40Z", "ReceivedTime": "2026-12-01T14:29:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 45202, "LatencyMs": 167}
+{"EventID": "EVT00090", "EventTime": "2026-12-01T14:30:00Z", "ReceivedTime": "2026-12-01T14:30:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 177500, "LatencyMs": 446}
+{"EventID": "EVT00091", "EventTime": "2026-12-01T14:30:20Z", "ReceivedTime": "2026-12-01T14:30:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 143621, "LatencyMs": 589}
+{"EventID": "EVT00092", "EventTime": "2026-12-01T14:30:40Z", "ReceivedTime": "2026-12-01T14:30:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 49600, "LatencyMs": 350}
+{"EventID": "EVT00093", "EventTime": "2026-12-01T14:31:00Z", "ReceivedTime": "2026-12-01T14:31:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 22269, "LatencyMs": 256}
+{"EventID": "EVT00093", "EventTime": "2026-12-01T14:31:00Z", "ReceivedTime": "2026-12-01T14:31:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 22269, "LatencyMs": 256}
+{"EventID": "EVT00095", "EventTime": "2026-12-01T14:31:40Z", "ReceivedTime": "2026-12-01T14:31:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 34222, "LatencyMs": 467}
+{"EventID": "EVT00096", "EventTime": "2026-12-01T14:32:00Z", "ReceivedTime": "2026-12-01T14:32:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 71235, "LatencyMs": 115}
+{"EventID": "EVT00097", "EventTime": "2026-12-01T14:32:20Z", "ReceivedTime": "2026-12-01T14:32:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 40473, "LatencyMs": 362}
+{"EventID": "EVT00098", "EventTime": "2026-12-01T14:32:40Z", "ReceivedTime": "2026-12-01T14:32:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 28023, "LatencyMs": 325}
+{"EventID": "EVT00099", "EventTime": "2026-12-01T14:33:00Z", "ReceivedTime": "2026-12-01T14:33:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 159118, "LatencyMs": 550}
+{"EventID": "EVT00100", "EventTime": "2026-12-01T14:33:20Z", "ReceivedTime": "2026-12-01T14:33:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 65714, "LatencyMs": 507}
+{"EventID": "EVT00101", "EventTime": "2026-12-01T14:33:40Z", "ReceivedTime": "2026-12-01T14:33:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 59255, "LatencyMs": 468}
+{"EventID": "EVT00102", "EventTime": "2026-12-01T14:34:00Z", "ReceivedTime": "2026-12-01T14:34:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 149008, "LatencyMs": 178}
+{"EventID": "EVT00103", "EventTime": "2026-12-01T14:34:20Z", "ReceivedTime": "2026-12-01T14:34:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 42024, "LatencyMs": 476}
+{"EventID": "EVT00104", "EventTime": "2026-12-01T14:34:40Z", "ReceivedTime": "2026-12-01T14:34:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 177008, "LatencyMs": 493}
+{"EventID": "EVT00105", "EventTime": "2026-12-01T14:35:00Z", "ReceivedTime": "2026-12-01T14:35:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 153621, "LatencyMs": 150}
+{"EventID": "EVT00094", "EventTime": "2026-12-01T14:31:20Z", "ReceivedTime": "2026-12-01T14:35:20Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 159056, "LatencyMs": 439}
+{"EventID": "EVT00106", "EventTime": "2026-12-01T14:35:20Z", "ReceivedTime": "2026-12-01T14:35:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 111941, "LatencyMs": 249}
+{"EventID": "EVT00107", "EventTime": "2026-12-01T14:35:40Z", "ReceivedTime": "2026-12-01T14:35:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 59475, "LatencyMs": 291}
+{"EventID": "EVT00108", "EventTime": "2026-12-01T14:36:00Z", "ReceivedTime": "2026-12-01T14:36:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 44222, "LatencyMs": 466}
+{"EventID": "EVT00109", "EventTime": "2026-12-01T14:36:20Z", "ReceivedTime": "2026-12-01T14:36:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 98289, "LatencyMs": 256}
+{"EventID": "EVT00110", "EventTime": "2026-12-01T14:36:40Z", "ReceivedTime": "2026-12-01T14:36:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 96441, "LatencyMs": 233}
+{"EventID": "EVT00111", "EventTime": "2026-12-01T14:37:00Z", "ReceivedTime": "2026-12-01T14:37:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 73244, "LatencyMs": 451}
+{"EventID": "EVT00112", "EventTime": "2026-12-01T14:37:20Z", "ReceivedTime": "2026-12-01T14:37:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 109699, "LatencyMs": 415}
+{"EventID": "EVT00113", "EventTime": "2026-12-01T14:37:40Z", "ReceivedTime": "2026-12-01T14:37:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 154042, "LatencyMs": 566}
+{"EventID": "EVT00114", "EventTime": "2026-12-01T14:38:00Z", "ReceivedTime": "2026-12-01T14:38:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 48764, "LatencyMs": 327}
+{"EventID": "EVT00115", "EventTime": "2026-12-01T14:38:20Z", "ReceivedTime": "2026-12-01T14:38:22Z", "Channel": "In person", "Status": "Declined", "AmountCents": 18984, "LatencyMs": 341}
+{"EventID": "EVT00116", "EventTime": "2026-12-01T14:38:40Z", "ReceivedTime": "2026-12-01T14:38:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 99076, "LatencyMs": 149}
+{"EventID": "EVT00117", "EventTime": "2026-12-01T14:39:00Z", "ReceivedTime": "2026-12-01T14:39:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 152245, "LatencyMs": 114}
+{"EventID": "EVT00118", "EventTime": "2026-12-01T14:39:20Z", "ReceivedTime": "2026-12-01T14:39:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 165591, "LatencyMs": 334}
+{"EventID": "EVT00119", "EventTime": "2026-12-01T14:39:40Z", "ReceivedTime": "2026-12-01T14:39:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 153725, "LatencyMs": 131}
+{"EventID": "EVT00120", "EventTime": "2026-12-01T14:40:00Z", "ReceivedTime": "2026-12-01T14:40:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 160876, "LatencyMs": 383}
+{"EventID": "EVT00121", "EventTime": "2026-12-01T14:40:20Z", "ReceivedTime": "2026-12-01T14:40:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 66080, "LatencyMs": 332}
+{"EventID": "EVT00122", "EventTime": "2026-12-01T14:40:40Z", "ReceivedTime": "2026-12-01T14:40:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 145996, "LatencyMs": 596}
+{"EventID": "EVT00123", "EventTime": "2026-12-01T14:41:00Z", "ReceivedTime": "2026-12-01T14:41:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 5092, "LatencyMs": 532}
+{"EventID": "EVT00124", "EventTime": "2026-12-01T14:41:20Z", "ReceivedTime": "2026-12-01T14:41:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 166240, "LatencyMs": 448}
+{"EventID": "EVT00124", "EventTime": "2026-12-01T14:41:20Z", "ReceivedTime": "2026-12-01T14:41:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 166240, "LatencyMs": 448}
+{"EventID": "EVT00125", "EventTime": "2026-12-01T14:41:40Z", "ReceivedTime": "2026-12-01T14:41:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 113699, "LatencyMs": 317}
+{"EventID": "EVT00126", "EventTime": "2026-12-01T14:42:00Z", "ReceivedTime": "2026-12-01T14:42:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 55346, "LatencyMs": 177}
+{"EventID": "EVT00127", "EventTime": "2026-12-01T14:42:20Z", "ReceivedTime": "2026-12-01T14:42:22Z", "Channel": "Online", "Status": "Declined", "AmountCents": 31112, "LatencyMs": 269}
+{"EventID": "EVT00128", "EventTime": "2026-12-01T14:42:40Z", "ReceivedTime": "2026-12-01T14:42:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 61402, "LatencyMs": 209}
+{"EventID": "EVT00129", "EventTime": "2026-12-01T14:43:00Z", "ReceivedTime": "2026-12-01T14:43:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 156779, "LatencyMs": 360}
+{"EventID": "EVT00130", "EventTime": "2026-12-01T14:43:20Z", "ReceivedTime": "2026-12-01T14:43:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 12210, "LatencyMs": 260}
+{"EventID": "EVT00131", "EventTime": "2026-12-01T14:43:40Z", "ReceivedTime": "2026-12-01T14:43:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 179043, "LatencyMs": 393}
+{"EventID": "EVT00132", "EventTime": "2026-12-01T14:44:00Z", "ReceivedTime": "2026-12-01T14:44:02Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 102257, "LatencyMs": 144}
+{"EventID": "EVT00133", "EventTime": "2026-12-01T14:44:20Z", "ReceivedTime": "2026-12-01T14:44:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 141664, "LatencyMs": 410}
+{"EventID": "EVT00134", "EventTime": "2026-12-01T14:44:40Z", "ReceivedTime": "2026-12-01T14:44:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 25350, "LatencyMs": 334}
+{"EventID": "EVT00135", "EventTime": "2026-12-01T14:45:00Z", "ReceivedTime": "2026-12-01T14:45:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 98008, "LatencyMs": 511}
+{"EventID": "EVT00136", "EventTime": "2026-12-01T14:45:20Z", "ReceivedTime": "2026-12-01T14:45:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 136121, "LatencyMs": 104}
+{"EventID": "EVT00137", "EventTime": "2026-12-01T14:45:40Z", "ReceivedTime": "2026-12-01T14:45:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 1995, "LatencyMs": 513}
+{"EventID": "EVT00138", "EventTime": "2026-12-01T14:46:00Z", "ReceivedTime": "2026-12-01T14:46:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 20801, "LatencyMs": 374}
+{"EventID": "EVT00139", "EventTime": "2026-12-01T14:46:20Z", "ReceivedTime": "2026-12-01T14:46:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 130397, "LatencyMs": 404}
+{"EventID": "EVT00140", "EventTime": "2026-12-01T14:46:40Z", "ReceivedTime": "2026-12-01T14:46:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 3326, "LatencyMs": 3181}
+{"EventID": "EVT00142", "EventTime": "2026-12-01T14:47:20Z", "ReceivedTime": "2026-12-01T14:47:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 5463, "LatencyMs": 2074}
+{"EventID": "EVT00143", "EventTime": "2026-12-01T14:47:40Z", "ReceivedTime": "2026-12-01T14:47:42Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 12312, "LatencyMs": 2418}
+{"EventID": "EVT00144", "EventTime": "2026-12-01T14:48:00Z", "ReceivedTime": "2026-12-01T14:48:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 147328, "LatencyMs": 2047}
+{"EventID": "EVT00145", "EventTime": "2026-12-01T14:48:20Z", "ReceivedTime": "2026-12-01T14:48:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 5221, "LatencyMs": 1896}
+{"EventID": "EVT00146", "EventTime": "2026-12-01T14:48:40Z", "ReceivedTime": "2026-12-01T14:48:42Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 177530, "LatencyMs": 2045}
+{"EventID": "EVT00147", "EventTime": "2026-12-01T14:49:00Z", "ReceivedTime": "2026-12-01T14:49:02Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 107113, "LatencyMs": 2701}
+{"EventID": "EVT00148", "EventTime": "2026-12-01T14:49:20Z", "ReceivedTime": "2026-12-01T14:49:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 99776, "LatencyMs": 2759}
+{"EventID": "EVT00149", "EventTime": "2026-12-01T14:49:40Z", "ReceivedTime": "2026-12-01T14:49:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 24547, "LatencyMs": 3174}
+{"EventID": "EVT00150", "EventTime": "2026-12-01T14:50:00Z", "ReceivedTime": "2026-12-01T14:50:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 15440, "LatencyMs": 2399}
+{"EventID": "EVT00151", "EventTime": "2026-12-01T14:50:20Z", "ReceivedTime": "2026-12-01T14:50:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 16387, "LatencyMs": 1404}
+{"EventID": "EVT00152", "EventTime": "2026-12-01T14:50:40Z", "ReceivedTime": "2026-12-01T14:50:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 1091, "LatencyMs": 1974}
+{"EventID": "EVT00141", "EventTime": "2026-12-01T14:47:00Z", "ReceivedTime": "2026-12-01T14:51:00Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 145894, "LatencyMs": 2265}
+{"EventID": "EVT00153", "EventTime": "2026-12-01T14:51:00Z", "ReceivedTime": "2026-12-01T14:51:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 54201, "LatencyMs": 2551}
+{"EventID": "EVT00154", "EventTime": "2026-12-01T14:51:20Z", "ReceivedTime": "2026-12-01T14:51:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 136916, "LatencyMs": 2844}
+{"EventID": "EVT00155", "EventTime": "2026-12-01T14:51:40Z", "ReceivedTime": "2026-12-01T14:51:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 27143, "LatencyMs": 1493}
+{"EventID": "EVT00155", "EventTime": "2026-12-01T14:51:40Z", "ReceivedTime": "2026-12-01T14:51:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 27143, "LatencyMs": 1493}
+{"EventID": "EVT00156", "EventTime": "2026-12-01T14:52:00Z", "ReceivedTime": "2026-12-01T14:52:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 69035, "LatencyMs": 3027}
+{"EventID": "EVT00157", "EventTime": "2026-12-01T14:52:20Z", "ReceivedTime": "2026-12-01T14:52:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 41369, "LatencyMs": 2187}
+{"EventID": "EVT00158", "EventTime": "2026-12-01T14:52:40Z", "ReceivedTime": "2026-12-01T14:52:42Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 51597, "LatencyMs": 2333}
+{"EventID": "EVT00159", "EventTime": "2026-12-01T14:53:00Z", "ReceivedTime": "2026-12-01T14:53:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 168033, "LatencyMs": 1803}
+{"EventID": "EVT00160", "EventTime": "2026-12-01T14:53:20Z", "ReceivedTime": "2026-12-01T14:53:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 90485, "LatencyMs": 1614}
+{"EventID": "EVT00161", "EventTime": "2026-12-01T14:53:40Z", "ReceivedTime": "2026-12-01T14:53:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 141088, "LatencyMs": 2143}
+{"EventID": "EVT00162", "EventTime": "2026-12-01T14:54:00Z", "ReceivedTime": "2026-12-01T14:54:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 38775, "LatencyMs": 1665}
+{"EventID": "EVT00163", "EventTime": "2026-12-01T14:54:20Z", "ReceivedTime": "2026-12-01T14:54:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 44114, "LatencyMs": 2579}
+{"EventID": "EVT00164", "EventTime": "2026-12-01T14:54:40Z", "ReceivedTime": "2026-12-01T14:54:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 30479, "LatencyMs": 1524}
+{"EventID": "EVT00165", "EventTime": "2026-12-01T14:55:00Z", "ReceivedTime": "2026-12-01T14:55:02Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 95377, "LatencyMs": 2428}
+{"EventID": "EVT00166", "EventTime": "2026-12-01T14:55:20Z", "ReceivedTime": "2026-12-01T14:55:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 22621, "LatencyMs": 1439}
+{"EventID": "EVT00167", "EventTime": "2026-12-01T14:55:40Z", "ReceivedTime": "2026-12-01T14:55:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 142517, "LatencyMs": 1433}
+{"EventID": "EVT00168", "EventTime": "2026-12-01T14:56:00Z", "ReceivedTime": "2026-12-01T14:56:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 10379, "LatencyMs": 2729}
+{"EventID": "EVT00169", "EventTime": "2026-12-01T14:56:20Z", "ReceivedTime": "2026-12-01T14:56:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 129822, "LatencyMs": 2927}
+{"EventID": "EVT00170", "EventTime": "2026-12-01T14:56:40Z", "ReceivedTime": "2026-12-01T14:56:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 142593, "LatencyMs": 1797}
+{"EventID": "EVT00171", "EventTime": "2026-12-01T14:57:00Z", "ReceivedTime": "2026-12-01T14:57:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 62953, "LatencyMs": 2133}
+{"EventID": "EVT00172", "EventTime": "2026-12-01T14:57:20Z", "ReceivedTime": "2026-12-01T14:57:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 145376, "LatencyMs": 1769}
+{"EventID": "EVT00173", "EventTime": "2026-12-01T14:57:40Z", "ReceivedTime": "2026-12-01T14:57:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 41237, "LatencyMs": 2476}
+{"EventID": "EVT00174", "EventTime": "2026-12-01T14:58:00Z", "ReceivedTime": "2026-12-01T14:58:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 172062, "LatencyMs": 2406}
+{"EventID": "EVT00175", "EventTime": "2026-12-01T14:58:20Z", "ReceivedTime": "2026-12-01T14:58:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 40796, "LatencyMs": 2119}
+{"EventID": "EVT00176", "EventTime": "2026-12-01T14:58:40Z", "ReceivedTime": "2026-12-01T14:58:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 13138, "LatencyMs": 2390}
+{"EventID": "EVT00177", "EventTime": "2026-12-01T14:59:00Z", "ReceivedTime": "2026-12-01T14:59:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 164629, "LatencyMs": 1833}
+{"EventID": "EVT00178", "EventTime": "2026-12-01T14:59:20Z", "ReceivedTime": "2026-12-01T14:59:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 158234, "LatencyMs": 1500}
+{"EventID": "EVT00179", "EventTime": "2026-12-01T14:59:40Z", "ReceivedTime": "2026-12-01T14:59:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 54234, "LatencyMs": 2003}
+{"EventID": "EVT00180", "EventTime": "2026-12-01T15:00:00Z", "ReceivedTime": "2026-12-01T15:00:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 157661, "LatencyMs": 1860}
+{"EventID": "EVT00181", "EventTime": "2026-12-01T15:00:20Z", "ReceivedTime": "2026-12-01T15:00:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 34891, "LatencyMs": 2567}
+{"EventID": "EVT00182", "EventTime": "2026-12-01T15:00:40Z", "ReceivedTime": "2026-12-01T15:00:42Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 39007, "LatencyMs": 1581}
+{"EventID": "EVT00183", "EventTime": "2026-12-01T15:01:00Z", "ReceivedTime": "2026-12-01T15:01:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 84552, "LatencyMs": 2832}
+{"EventID": "EVT00184", "EventTime": "2026-12-01T15:01:20Z", "ReceivedTime": "2026-12-01T15:01:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 142264, "LatencyMs": 1951}
+{"EventID": "EVT00185", "EventTime": "2026-12-01T15:01:40Z", "ReceivedTime": "2026-12-01T15:01:42Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 3611, "LatencyMs": 1978}
+{"EventID": "EVT00186", "EventTime": "2026-12-01T15:02:00Z", "ReceivedTime": "2026-12-01T15:02:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 55188, "LatencyMs": 2148}
+{"EventID": "EVT00186", "EventTime": "2026-12-01T15:02:00Z", "ReceivedTime": "2026-12-01T15:02:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 55188, "LatencyMs": 2148}
+{"EventID": "EVT00187", "EventTime": "2026-12-01T15:02:20Z", "ReceivedTime": "2026-12-01T15:02:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 82769, "LatencyMs": 2824}
+{"EventID": "EVT00189", "EventTime": "2026-12-01T15:03:00Z", "ReceivedTime": "2026-12-01T15:03:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 33355, "LatencyMs": 1711}
+{"EventID": "EVT00190", "EventTime": "2026-12-01T15:03:20Z", "ReceivedTime": "2026-12-01T15:03:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 141771, "LatencyMs": 2776}
+{"EventID": "EVT00191", "EventTime": "2026-12-01T15:03:40Z", "ReceivedTime": "2026-12-01T15:03:42Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 131148, "LatencyMs": 2128}
+{"EventID": "EVT00192", "EventTime": "2026-12-01T15:04:00Z", "ReceivedTime": "2026-12-01T15:04:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 32891, "LatencyMs": 2547}
+{"EventID": "EVT00193", "EventTime": "2026-12-01T15:04:20Z", "ReceivedTime": "2026-12-01T15:04:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 179531, "LatencyMs": 1554}
+{"EventID": "EVT00194", "EventTime": "2026-12-01T15:04:40Z", "ReceivedTime": "2026-12-01T15:04:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 56788, "LatencyMs": 1894}
+{"EventID": "EVT00195", "EventTime": "2026-12-01T15:05:00Z", "ReceivedTime": "2026-12-01T15:05:02Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 151007, "LatencyMs": 2067}
+{"EventID": "EVT00196", "EventTime": "2026-12-01T15:05:20Z", "ReceivedTime": "2026-12-01T15:05:22Z", "Channel": "Partner API", "Status": "Declined", "AmountCents": 146421, "LatencyMs": 3038}
+{"EventID": "EVT00197", "EventTime": "2026-12-01T15:05:40Z", "ReceivedTime": "2026-12-01T15:05:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 162072, "LatencyMs": 1904}
+{"EventID": "EVT00198", "EventTime": "2026-12-01T15:06:00Z", "ReceivedTime": "2026-12-01T15:06:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 124377, "LatencyMs": 2356}
+{"EventID": "EVT00199", "EventTime": "2026-12-01T15:06:20Z", "ReceivedTime": "2026-12-01T15:06:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 122296, "LatencyMs": 1743}
+{"EventID": "EVT00188", "EventTime": "2026-12-01T15:02:40Z", "ReceivedTime": "2026-12-01T15:06:40Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 178715, "LatencyMs": 1586}
+{"EventID": "EVT00200", "EventTime": "2026-12-01T15:06:40Z", "ReceivedTime": "2026-12-01T15:06:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 109906, "LatencyMs": 526}
+{"EventID": "EVT00201", "EventTime": "2026-12-01T15:07:00Z", "ReceivedTime": "2026-12-01T15:07:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 45491, "LatencyMs": 268}
+{"EventID": "EVT00202", "EventTime": "2026-12-01T15:07:20Z", "ReceivedTime": "2026-12-01T15:07:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 113711, "LatencyMs": 243}
+{"EventID": "EVT00203", "EventTime": "2026-12-01T15:07:40Z", "ReceivedTime": "2026-12-01T15:07:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 125969, "LatencyMs": 470}
+{"EventID": "EVT00204", "EventTime": "2026-12-01T15:08:00Z", "ReceivedTime": "2026-12-01T15:08:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 144008, "LatencyMs": 139}
+{"EventID": "EVT00205", "EventTime": "2026-12-01T15:08:20Z", "ReceivedTime": "2026-12-01T15:08:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 137322, "LatencyMs": 383}
+{"EventID": "EVT00206", "EventTime": "2026-12-01T15:08:40Z", "ReceivedTime": "2026-12-01T15:08:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 130545, "LatencyMs": 543}
+{"EventID": "EVT00207", "EventTime": "2026-12-01T15:09:00Z", "ReceivedTime": "2026-12-01T15:09:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 139973, "LatencyMs": 366}
+{"EventID": "EVT00208", "EventTime": "2026-12-01T15:09:20Z", "ReceivedTime": "2026-12-01T15:09:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 56041, "LatencyMs": 101}
+{"EventID": "EVT00209", "EventTime": "2026-12-01T15:09:40Z", "ReceivedTime": "2026-12-01T15:09:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 146023, "LatencyMs": 505}
+{"EventID": "EVT00210", "EventTime": "2026-12-01T15:10:00Z", "ReceivedTime": "2026-12-01T15:10:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 36998, "LatencyMs": 256}
+{"EventID": "EVT00211", "EventTime": "2026-12-01T15:10:20Z", "ReceivedTime": "2026-12-01T15:10:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 170761, "LatencyMs": 145}
+{"EventID": "EVT00212", "EventTime": "2026-12-01T15:10:40Z", "ReceivedTime": "2026-12-01T15:10:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 171363, "LatencyMs": 456}
+{"EventID": "EVT00213", "EventTime": "2026-12-01T15:11:00Z", "ReceivedTime": "2026-12-01T15:11:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 113090, "LatencyMs": 94}
+{"EventID": "EVT00214", "EventTime": "2026-12-01T15:11:20Z", "ReceivedTime": "2026-12-01T15:11:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 153611, "LatencyMs": 240}
+{"EventID": "EVT00215", "EventTime": "2026-12-01T15:11:40Z", "ReceivedTime": "2026-12-01T15:11:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 91845, "LatencyMs": 153}
+{"EventID": "EVT00216", "EventTime": "2026-12-01T15:12:00Z", "ReceivedTime": "2026-12-01T15:12:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 86475, "LatencyMs": 529}
+{"EventID": "EVT00217", "EventTime": "2026-12-01T15:12:20Z", "ReceivedTime": "2026-12-01T15:12:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 70001, "LatencyMs": 511}
+{"EventID": "EVT00217", "EventTime": "2026-12-01T15:12:20Z", "ReceivedTime": "2026-12-01T15:12:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 70001, "LatencyMs": 511}
+{"EventID": "EVT00218", "EventTime": "2026-12-01T15:12:40Z", "ReceivedTime": "2026-12-01T15:12:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 175470, "LatencyMs": 326}
+{"EventID": "EVT00219", "EventTime": "2026-12-01T15:13:00Z", "ReceivedTime": "2026-12-01T15:13:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 177391, "LatencyMs": 404}
+{"EventID": "EVT00220", "EventTime": "2026-12-01T15:13:20Z", "ReceivedTime": "2026-12-01T15:13:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 159259, "LatencyMs": 465}
+{"EventID": "EVT00221", "EventTime": "2026-12-01T15:13:40Z", "ReceivedTime": "2026-12-01T15:13:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 139856, "LatencyMs": 586}
+{"EventID": "EVT00222", "EventTime": "2026-12-01T15:14:00Z", "ReceivedTime": "2026-12-01T15:14:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 3165, "LatencyMs": 235}
+{"EventID": "EVT00223", "EventTime": "2026-12-01T15:14:20Z", "ReceivedTime": "2026-12-01T15:14:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 1267, "LatencyMs": 615}
+{"EventID": "EVT00224", "EventTime": "2026-12-01T15:14:40Z", "ReceivedTime": "2026-12-01T15:14:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 104431, "LatencyMs": 550}
+{"EventID": "EVT00225", "EventTime": "2026-12-01T15:15:00Z", "ReceivedTime": "2026-12-01T15:15:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 33911, "LatencyMs": 151}
+{"EventID": "EVT00226", "EventTime": "2026-12-01T15:15:20Z", "ReceivedTime": "2026-12-01T15:15:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 30051, "LatencyMs": 463}
+{"EventID": "EVT00227", "EventTime": "2026-12-01T15:15:40Z", "ReceivedTime": "2026-12-01T15:15:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 14381, "LatencyMs": 470}
+{"EventID": "EVT00228", "EventTime": "2026-12-01T15:16:00Z", "ReceivedTime": "2026-12-01T15:16:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 80537, "LatencyMs": 415}
+{"EventID": "EVT00229", "EventTime": "2026-12-01T15:16:20Z", "ReceivedTime": "2026-12-01T15:16:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 3278, "LatencyMs": 150}
+{"EventID": "EVT00230", "EventTime": "2026-12-01T15:16:40Z", "ReceivedTime": "2026-12-01T15:16:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 38807, "LatencyMs": 499}
+{"EventID": "EVT00231", "EventTime": "2026-12-01T15:17:00Z", "ReceivedTime": "2026-12-01T15:17:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 86671, "LatencyMs": 255}
+{"EventID": "EVT00232", "EventTime": "2026-12-01T15:17:20Z", "ReceivedTime": "2026-12-01T15:17:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 161310, "LatencyMs": 296}
+{"EventID": "EVT00233", "EventTime": "2026-12-01T15:17:40Z", "ReceivedTime": "2026-12-01T15:17:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 87816, "LatencyMs": 461}
+{"EventID": "EVT00234", "EventTime": "2026-12-01T15:18:00Z", "ReceivedTime": "2026-12-01T15:18:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 9505, "LatencyMs": 181}
+{"EventID": "EVT00236", "EventTime": "2026-12-01T15:18:40Z", "ReceivedTime": "2026-12-01T15:18:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 179923, "LatencyMs": 103}
+{"EventID": "EVT00237", "EventTime": "2026-12-01T15:19:00Z", "ReceivedTime": "2026-12-01T15:19:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 40074, "LatencyMs": 582}
+{"EventID": "EVT00238", "EventTime": "2026-12-01T15:19:20Z", "ReceivedTime": "2026-12-01T15:19:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 143152, "LatencyMs": 647}
+{"EventID": "EVT00239", "EventTime": "2026-12-01T15:19:40Z", "ReceivedTime": "2026-12-01T15:19:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 64253, "LatencyMs": 544}
+{"EventID": "EVT00240", "EventTime": "2026-12-01T15:20:00Z", "ReceivedTime": "2026-12-01T15:20:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 142404, "LatencyMs": 169}
+{"EventID": "EVT00241", "EventTime": "2026-12-01T15:20:20Z", "ReceivedTime": "2026-12-01T15:20:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 9909, "LatencyMs": 432}
+{"EventID": "EVT00242", "EventTime": "2026-12-01T15:20:40Z", "ReceivedTime": "2026-12-01T15:20:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 135022, "LatencyMs": 167}
+{"EventID": "EVT00243", "EventTime": "2026-12-01T15:21:00Z", "ReceivedTime": "2026-12-01T15:21:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 137887, "LatencyMs": 550}
+{"EventID": "EVT00244", "EventTime": "2026-12-01T15:21:20Z", "ReceivedTime": "2026-12-01T15:21:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 122355, "LatencyMs": 579}
+{"EventID": "EVT00245", "EventTime": "2026-12-01T15:21:40Z", "ReceivedTime": "2026-12-01T15:21:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 27200, "LatencyMs": 195}
+{"EventID": "EVT00246", "EventTime": "2026-12-01T15:22:00Z", "ReceivedTime": "2026-12-01T15:22:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 155383, "LatencyMs": 164}
+{"EventID": "EVT00235", "EventTime": "2026-12-01T15:18:20Z", "ReceivedTime": "2026-12-01T15:22:20Z", "Channel": "In person", "Status": "Captured", "AmountCents": 82159, "LatencyMs": 185}
+{"EventID": "EVT00247", "EventTime": "2026-12-01T15:22:20Z", "ReceivedTime": "2026-12-01T15:22:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 22456, "LatencyMs": 606}
+{"EventID": "EVT00248", "EventTime": "2026-12-01T15:22:40Z", "ReceivedTime": "2026-12-01T15:22:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 163743, "LatencyMs": 148}
+{"EventID": "EVT00248", "EventTime": "2026-12-01T15:22:40Z", "ReceivedTime": "2026-12-01T15:22:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 163743, "LatencyMs": 148}
+{"EventID": "EVT00249", "EventTime": "2026-12-01T15:23:00Z", "ReceivedTime": "2026-12-01T15:23:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 13976, "LatencyMs": 580}
+{"EventID": "EVT00250", "EventTime": "2026-12-01T15:23:20Z", "ReceivedTime": "2026-12-01T15:23:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 85180, "LatencyMs": 556}
+{"EventID": "EVT00251", "EventTime": "2026-12-01T15:23:40Z", "ReceivedTime": "2026-12-01T15:23:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 90155, "LatencyMs": 498}
+{"EventID": "EVT00252", "EventTime": "2026-12-01T15:24:00Z", "ReceivedTime": "2026-12-01T15:24:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 125672, "LatencyMs": 150}
+{"EventID": "EVT00253", "EventTime": "2026-12-01T15:24:20Z", "ReceivedTime": "2026-12-01T15:24:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 46223, "LatencyMs": 379}
+{"EventID": "EVT00254", "EventTime": "2026-12-01T15:24:40Z", "ReceivedTime": "2026-12-01T15:24:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 1844, "LatencyMs": 468}
+{"EventID": "EVT00255", "EventTime": "2026-12-01T15:25:00Z", "ReceivedTime": "2026-12-01T15:25:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 145444, "LatencyMs": 131}
+{"EventID": "EVT00256", "EventTime": "2026-12-01T15:25:20Z", "ReceivedTime": "2026-12-01T15:25:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 19470, "LatencyMs": 93}
+{"EventID": "EVT00257", "EventTime": "2026-12-01T15:25:40Z", "ReceivedTime": "2026-12-01T15:25:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 138040, "LatencyMs": 121}
+{"EventID": "EVT00258", "EventTime": "2026-12-01T15:26:00Z", "ReceivedTime": "2026-12-01T15:26:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 145391, "LatencyMs": 595}
+{"EventID": "EVT00259", "EventTime": "2026-12-01T15:26:20Z", "ReceivedTime": "2026-12-01T15:26:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 11358, "LatencyMs": 282}
+{"EventID": "EVT00260", "EventTime": "2026-12-01T15:26:40Z", "ReceivedTime": "2026-12-01T15:26:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 146979, "LatencyMs": 497}
+{"EventID": "EVT00261", "EventTime": "2026-12-01T15:27:00Z", "ReceivedTime": "2026-12-01T15:27:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 171797, "LatencyMs": 414}
+{"EventID": "EVT00262", "EventTime": "2026-12-01T15:27:20Z", "ReceivedTime": "2026-12-01T15:27:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 105802, "LatencyMs": 624}
+{"EventID": "EVT00263", "EventTime": "2026-12-01T15:27:40Z", "ReceivedTime": "2026-12-01T15:27:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 142218, "LatencyMs": 161}
+{"EventID": "EVT00264", "EventTime": "2026-12-01T15:28:00Z", "ReceivedTime": "2026-12-01T15:28:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 71378, "LatencyMs": 361}
+{"EventID": "EVT00265", "EventTime": "2026-12-01T15:28:20Z", "ReceivedTime": "2026-12-01T15:28:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 39360, "LatencyMs": 451}
+{"EventID": "EVT00266", "EventTime": "2026-12-01T15:28:40Z", "ReceivedTime": "2026-12-01T15:28:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 97722, "LatencyMs": 112}
+{"EventID": "EVT00267", "EventTime": "2026-12-01T15:29:00Z", "ReceivedTime": "2026-12-01T15:29:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 151006, "LatencyMs": 97}
+{"EventID": "EVT00268", "EventTime": "2026-12-01T15:29:20Z", "ReceivedTime": "2026-12-01T15:29:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 117545, "LatencyMs": 538}
+{"EventID": "EVT00269", "EventTime": "2026-12-01T15:29:40Z", "ReceivedTime": "2026-12-01T15:29:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 169495, "LatencyMs": 229}
+{"EventID": "EVT00270", "EventTime": "2026-12-01T15:30:00Z", "ReceivedTime": "2026-12-01T15:30:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 99660, "LatencyMs": 376}
+{"EventID": "EVT00271", "EventTime": "2026-12-01T15:30:20Z", "ReceivedTime": "2026-12-01T15:30:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 35607, "LatencyMs": 523}
+{"EventID": "EVT00272", "EventTime": "2026-12-01T15:30:40Z", "ReceivedTime": "2026-12-01T15:30:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 24362, "LatencyMs": 557}
+{"EventID": "EVT00273", "EventTime": "2026-12-01T15:31:00Z", "ReceivedTime": "2026-12-01T15:31:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 86586, "LatencyMs": 188}
+{"EventID": "EVT00274", "EventTime": "2026-12-01T15:31:20Z", "ReceivedTime": "2026-12-01T15:31:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 147369, "LatencyMs": 177}
+{"EventID": "EVT00275", "EventTime": "2026-12-01T15:31:40Z", "ReceivedTime": "2026-12-01T15:31:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 89975, "LatencyMs": 598}
+{"EventID": "EVT00276", "EventTime": "2026-12-01T15:32:00Z", "ReceivedTime": "2026-12-01T15:32:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 170563, "LatencyMs": 507}
+{"EventID": "EVT00277", "EventTime": "2026-12-01T15:32:20Z", "ReceivedTime": "2026-12-01T15:32:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 72244, "LatencyMs": 520}
+{"EventID": "EVT00278", "EventTime": "2026-12-01T15:32:40Z", "ReceivedTime": "2026-12-01T15:32:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 44605, "LatencyMs": 326}
+{"EventID": "EVT00279", "EventTime": "2026-12-01T15:33:00Z", "ReceivedTime": "2026-12-01T15:33:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 34410, "LatencyMs": 631}
+{"EventID": "EVT00279", "EventTime": "2026-12-01T15:33:00Z", "ReceivedTime": "2026-12-01T15:33:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 34410, "LatencyMs": 631}
+{"EventID": "EVT00280", "EventTime": "2026-12-01T15:33:20Z", "ReceivedTime": "2026-12-01T15:33:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 52287, "LatencyMs": 509}
+{"EventID": "EVT00281", "EventTime": "2026-12-01T15:33:40Z", "ReceivedTime": "2026-12-01T15:33:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 59138, "LatencyMs": 243}
+{"EventID": "EVT00283", "EventTime": "2026-12-01T15:34:20Z", "ReceivedTime": "2026-12-01T15:34:22Z", "Channel": "Online", "Status": "Declined", "AmountCents": 109297, "LatencyMs": 95}
+{"EventID": "EVT00284", "EventTime": "2026-12-01T15:34:40Z", "ReceivedTime": "2026-12-01T15:34:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 158760, "LatencyMs": 287}
+{"EventID": "EVT00285", "EventTime": "2026-12-01T15:35:00Z", "ReceivedTime": "2026-12-01T15:35:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 176480, "LatencyMs": 341}
+{"EventID": "EVT00286", "EventTime": "2026-12-01T15:35:20Z", "ReceivedTime": "2026-12-01T15:35:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 165060, "LatencyMs": 462}
+{"EventID": "EVT00287", "EventTime": "2026-12-01T15:35:40Z", "ReceivedTime": "2026-12-01T15:35:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 165744, "LatencyMs": 168}
+{"EventID": "EVT00288", "EventTime": "2026-12-01T15:36:00Z", "ReceivedTime": "2026-12-01T15:36:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 170492, "LatencyMs": 574}
+{"EventID": "EVT00289", "EventTime": "2026-12-01T15:36:20Z", "ReceivedTime": "2026-12-01T15:36:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 48381, "LatencyMs": 497}
+{"EventID": "EVT00290", "EventTime": "2026-12-01T15:36:40Z", "ReceivedTime": "2026-12-01T15:36:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 128746, "LatencyMs": 360}
+{"EventID": "EVT00291", "EventTime": "2026-12-01T15:37:00Z", "ReceivedTime": "2026-12-01T15:37:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 178989, "LatencyMs": 628}
+{"EventID": "EVT00292", "EventTime": "2026-12-01T15:37:20Z", "ReceivedTime": "2026-12-01T15:37:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 99500, "LatencyMs": 500}
+{"EventID": "EVT00293", "EventTime": "2026-12-01T15:37:40Z", "ReceivedTime": "2026-12-01T15:37:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 50928, "LatencyMs": 149}
+{"EventID": "EVT00282", "EventTime": "2026-12-01T15:34:00Z", "ReceivedTime": "2026-12-01T15:38:00Z", "Channel": "Online", "Status": "Captured", "AmountCents": 17017, "LatencyMs": 93}
+{"EventID": "EVT00294", "EventTime": "2026-12-01T15:38:00Z", "ReceivedTime": "2026-12-01T15:38:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 47903, "LatencyMs": 114}
+{"EventID": "EVT00295", "EventTime": "2026-12-01T15:38:20Z", "ReceivedTime": "2026-12-01T15:38:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 143098, "LatencyMs": 233}
+{"EventID": "EVT00296", "EventTime": "2026-12-01T15:38:40Z", "ReceivedTime": "2026-12-01T15:38:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 173615, "LatencyMs": 261}
+{"EventID": "EVT00297", "EventTime": "2026-12-01T15:39:00Z", "ReceivedTime": "2026-12-01T15:39:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 14752, "LatencyMs": 487}
+{"EventID": "EVT00298", "EventTime": "2026-12-01T15:39:20Z", "ReceivedTime": "2026-12-01T15:39:22Z", "Channel": "In person", "Status": "Declined", "AmountCents": 111489, "LatencyMs": 500}
+{"EventID": "EVT00299", "EventTime": "2026-12-01T15:39:40Z", "ReceivedTime": "2026-12-01T15:39:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 89173, "LatencyMs": 426}
+{"EventID": "EVT00300", "EventTime": "2026-12-01T15:40:00Z", "ReceivedTime": "2026-12-01T15:40:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 94934, "LatencyMs": 310}
+{"EventID": "EVT00301", "EventTime": "2026-12-01T15:40:20Z", "ReceivedTime": "2026-12-01T15:40:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 117459, "LatencyMs": 428}
+{"EventID": "EVT00302", "EventTime": "2026-12-01T15:40:40Z", "ReceivedTime": "2026-12-01T15:40:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 80110, "LatencyMs": 355}
+{"EventID": "EVT00303", "EventTime": "2026-12-01T15:41:00Z", "ReceivedTime": "2026-12-01T15:41:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 23539, "LatencyMs": 259}
+{"EventID": "EVT00304", "EventTime": "2026-12-01T15:41:20Z", "ReceivedTime": "2026-12-01T15:41:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 66173, "LatencyMs": 620}
+{"EventID": "EVT00305", "EventTime": "2026-12-01T15:41:40Z", "ReceivedTime": "2026-12-01T15:41:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 111512, "LatencyMs": 377}
+{"EventID": "EVT00306", "EventTime": "2026-12-01T15:42:00Z", "ReceivedTime": "2026-12-01T15:42:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 133277, "LatencyMs": 388}
+{"EventID": "EVT00307", "EventTime": "2026-12-01T15:42:20Z", "ReceivedTime": "2026-12-01T15:42:22Z", "Channel": "Online", "Status": "Declined", "AmountCents": 38758, "LatencyMs": 181}
+{"EventID": "EVT00308", "EventTime": "2026-12-01T15:42:40Z", "ReceivedTime": "2026-12-01T15:42:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 169161, "LatencyMs": 638}
+{"EventID": "EVT00309", "EventTime": "2026-12-01T15:43:00Z", "ReceivedTime": "2026-12-01T15:43:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 27455, "LatencyMs": 283}
+{"EventID": "EVT00310", "EventTime": "2026-12-01T15:43:20Z", "ReceivedTime": "2026-12-01T15:43:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 116902, "LatencyMs": 389}
+{"EventID": "EVT00310", "EventTime": "2026-12-01T15:43:20Z", "ReceivedTime": "2026-12-01T15:43:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 116902, "LatencyMs": 389}
+{"EventID": "EVT00311", "EventTime": "2026-12-01T15:43:40Z", "ReceivedTime": "2026-12-01T15:43:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 110472, "LatencyMs": 307}
+{"EventID": "EVT00312", "EventTime": "2026-12-01T15:44:00Z", "ReceivedTime": "2026-12-01T15:44:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 83479, "LatencyMs": 434}
+{"EventID": "EVT00313", "EventTime": "2026-12-01T15:44:20Z", "ReceivedTime": "2026-12-01T15:44:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 169873, "LatencyMs": 473}
+{"EventID": "EVT00314", "EventTime": "2026-12-01T15:44:40Z", "ReceivedTime": "2026-12-01T15:44:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 158136, "LatencyMs": 392}
+{"EventID": "EVT00315", "EventTime": "2026-12-01T15:45:00Z", "ReceivedTime": "2026-12-01T15:45:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 70872, "LatencyMs": 361}
+{"EventID": "EVT00316", "EventTime": "2026-12-01T15:45:20Z", "ReceivedTime": "2026-12-01T15:45:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 169074, "LatencyMs": 114}
+{"EventID": "EVT00317", "EventTime": "2026-12-01T15:45:40Z", "ReceivedTime": "2026-12-01T15:45:42Z", "Channel": "Online", "Status": "Declined", "AmountCents": 86108, "LatencyMs": 254}
+{"EventID": "EVT00318", "EventTime": "2026-12-01T15:46:00Z", "ReceivedTime": "2026-12-01T15:46:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 59041, "LatencyMs": 165}
+{"EventID": "EVT00319", "EventTime": "2026-12-01T15:46:20Z", "ReceivedTime": "2026-12-01T15:46:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 158622, "LatencyMs": 448}
+{"EventID": "EVT00320", "EventTime": "2026-12-01T15:46:40Z", "ReceivedTime": "2026-12-01T15:46:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 113745, "LatencyMs": 335}
+{"EventID": "EVT00321", "EventTime": "2026-12-01T15:47:00Z", "ReceivedTime": "2026-12-01T15:47:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 22387, "LatencyMs": 127}
+{"EventID": "EVT00322", "EventTime": "2026-12-01T15:47:20Z", "ReceivedTime": "2026-12-01T15:47:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 70544, "LatencyMs": 400}
+{"EventID": "EVT00323", "EventTime": "2026-12-01T15:47:40Z", "ReceivedTime": "2026-12-01T15:47:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 128638, "LatencyMs": 221}
+{"EventID": "EVT00324", "EventTime": "2026-12-01T15:48:00Z", "ReceivedTime": "2026-12-01T15:48:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 65122, "LatencyMs": 245}
+{"EventID": "EVT00325", "EventTime": "2026-12-01T15:48:20Z", "ReceivedTime": "2026-12-01T15:48:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 76619, "LatencyMs": 575}
+{"EventID": "EVT00326", "EventTime": "2026-12-01T15:48:40Z", "ReceivedTime": "2026-12-01T15:48:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 118948, "LatencyMs": 422}
+{"EventID": "EVT00327", "EventTime": "2026-12-01T15:49:00Z", "ReceivedTime": "2026-12-01T15:49:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 138296, "LatencyMs": 244}
+{"EventID": "EVT00328", "EventTime": "2026-12-01T15:49:20Z", "ReceivedTime": "2026-12-01T15:49:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 77990, "LatencyMs": 486}
+{"EventID": "EVT00330", "EventTime": "2026-12-01T15:50:00Z", "ReceivedTime": "2026-12-01T15:50:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 127886, "LatencyMs": 644}
+{"EventID": "EVT00331", "EventTime": "2026-12-01T15:50:20Z", "ReceivedTime": "2026-12-01T15:50:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 119103, "LatencyMs": 169}
+{"EventID": "EVT00332", "EventTime": "2026-12-01T15:50:40Z", "ReceivedTime": "2026-12-01T15:50:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 41832, "LatencyMs": 595}
+{"EventID": "EVT00333", "EventTime": "2026-12-01T15:51:00Z", "ReceivedTime": "2026-12-01T15:51:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 37197, "LatencyMs": 231}
+{"EventID": "EVT00334", "EventTime": "2026-12-01T15:51:20Z", "ReceivedTime": "2026-12-01T15:51:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 127410, "LatencyMs": 650}
+{"EventID": "EVT00335", "EventTime": "2026-12-01T15:51:40Z", "ReceivedTime": "2026-12-01T15:51:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 28845, "LatencyMs": 318}
+{"EventID": "EVT00336", "EventTime": "2026-12-01T15:52:00Z", "ReceivedTime": "2026-12-01T15:52:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 79414, "LatencyMs": 292}
+{"EventID": "EVT00337", "EventTime": "2026-12-01T15:52:20Z", "ReceivedTime": "2026-12-01T15:52:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 177001, "LatencyMs": 483}
+{"EventID": "EVT00338", "EventTime": "2026-12-01T15:52:40Z", "ReceivedTime": "2026-12-01T15:52:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 100778, "LatencyMs": 643}
+{"EventID": "EVT00339", "EventTime": "2026-12-01T15:53:00Z", "ReceivedTime": "2026-12-01T15:53:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 159518, "LatencyMs": 444}
+{"EventID": "EVT00340", "EventTime": "2026-12-01T15:53:20Z", "ReceivedTime": "2026-12-01T15:53:22Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 163924, "LatencyMs": 617}
+{"EventID": "EVT00329", "EventTime": "2026-12-01T15:49:40Z", "ReceivedTime": "2026-12-01T15:53:40Z", "Channel": "In person", "Status": "Captured", "AmountCents": 97498, "LatencyMs": 482}
+{"EventID": "EVT00341", "EventTime": "2026-12-01T15:53:40Z", "ReceivedTime": "2026-12-01T15:53:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 91235, "LatencyMs": 507}
+{"EventID": "EVT00341", "EventTime": "2026-12-01T15:53:40Z", "ReceivedTime": "2026-12-01T15:53:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 91235, "LatencyMs": 507}
+{"EventID": "EVT00342", "EventTime": "2026-12-01T15:54:00Z", "ReceivedTime": "2026-12-01T15:54:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 91629, "LatencyMs": 309}
+{"EventID": "EVT00343", "EventTime": "2026-12-01T15:54:20Z", "ReceivedTime": "2026-12-01T15:54:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 61310, "LatencyMs": 212}
+{"EventID": "EVT00344", "EventTime": "2026-12-01T15:54:40Z", "ReceivedTime": "2026-12-01T15:54:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 79064, "LatencyMs": 451}
+{"EventID": "EVT00345", "EventTime": "2026-12-01T15:55:00Z", "ReceivedTime": "2026-12-01T15:55:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 134081, "LatencyMs": 211}
+{"EventID": "EVT00346", "EventTime": "2026-12-01T15:55:20Z", "ReceivedTime": "2026-12-01T15:55:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 37223, "LatencyMs": 577}
+{"EventID": "EVT00347", "EventTime": "2026-12-01T15:55:40Z", "ReceivedTime": "2026-12-01T15:55:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 28168, "LatencyMs": 625}
+{"EventID": "EVT00348", "EventTime": "2026-12-01T15:56:00Z", "ReceivedTime": "2026-12-01T15:56:02Z", "Channel": "In person", "Status": "Captured", "AmountCents": 131982, "LatencyMs": 101}
+{"EventID": "EVT00349", "EventTime": "2026-12-01T15:56:20Z", "ReceivedTime": "2026-12-01T15:56:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 12577, "LatencyMs": 190}
+{"EventID": "EVT00350", "EventTime": "2026-12-01T15:56:40Z", "ReceivedTime": "2026-12-01T15:56:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 131902, "LatencyMs": 441}
+{"EventID": "EVT00351", "EventTime": "2026-12-01T15:57:00Z", "ReceivedTime": "2026-12-01T15:57:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 81494, "LatencyMs": 374}
+{"EventID": "EVT00352", "EventTime": "2026-12-01T15:57:20Z", "ReceivedTime": "2026-12-01T15:57:22Z", "Channel": "Online", "Status": "Captured", "AmountCents": 129565, "LatencyMs": 126}
+{"EventID": "EVT00353", "EventTime": "2026-12-01T15:57:40Z", "ReceivedTime": "2026-12-01T15:57:42Z", "Channel": "In person", "Status": "Captured", "AmountCents": 78588, "LatencyMs": 284}
+{"EventID": "EVT00354", "EventTime": "2026-12-01T15:58:00Z", "ReceivedTime": "2026-12-01T15:58:02Z", "Channel": "Online", "Status": "Captured", "AmountCents": 89273, "LatencyMs": 300}
+{"EventID": "EVT00355", "EventTime": "2026-12-01T15:58:20Z", "ReceivedTime": "2026-12-01T15:58:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 177817, "LatencyMs": 149}
+{"EventID": "EVT00356", "EventTime": "2026-12-01T15:58:40Z", "ReceivedTime": "2026-12-01T15:58:42Z", "Channel": "Online", "Status": "Captured", "AmountCents": 71358, "LatencyMs": 612}
+{"EventID": "EVT00357", "EventTime": "2026-12-01T15:59:00Z", "ReceivedTime": "2026-12-01T15:59:02Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 48554, "LatencyMs": 103}
+{"EventID": "EVT00358", "EventTime": "2026-12-01T15:59:20Z", "ReceivedTime": "2026-12-01T15:59:22Z", "Channel": "In person", "Status": "Captured", "AmountCents": 24118, "LatencyMs": 315}
+{"EventID": "EVT00359", "EventTime": "2026-12-01T15:59:40Z", "ReceivedTime": "2026-12-01T15:59:42Z", "Channel": "Partner API", "Status": "Captured", "AmountCents": 31908, "LatencyMs": 612}

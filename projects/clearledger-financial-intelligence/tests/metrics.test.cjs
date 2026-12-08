@@ -1,0 +1,10 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const CL=require('../dashboard/dist/metrics.js'),D=JSON.parse(fs.readFileSync(path.join(__dirname,'../dashboard/dist/data.json')));
+test('browser total reconciles to Python fixture',()=>{const m=CL.metrics(D.payments);assert.equal(m.bank,D.totals.BankCreditCents);assert.equal(m.processed-m.fees-m.outstanding+m.variance,m.bank);assert.equal(m.attempts,16120)});
+test('cohort filters compose and all money identities survive',()=>{const rows=CL.filterRows(D,{month:'202611',region:'South',channel:'2',sector:'Travel'});assert.ok(rows.length);const m=CL.metrics(rows);assert.equal(m.processed-m.fees-m.outstanding+m.variance,m.bank);assert.ok(rows.every(r=>r.ChannelKey===2&&String(r.DateKey).startsWith('202611')))});
+test('empty denominator is not misleading zero percent',()=>{assert.equal(CL.metrics([]).approval,null);assert.equal(CL.metrics([]).onTime,null)});
+test('duplicate replay IDs do not inflate money or count',()=>{const r=CL.replay(D.events);assert.equal(r.unique.length,360);assert.equal(r.duplicates,12);assert.equal(new Set(r.unique.map(e=>e.EventID)).size,r.unique.length)});
+test('event window uses event time even with delayed arrivals',()=>{const r=CL.replay(D.events);assert.ok(r.late>0);assert.ok(r.window.every(e=>Date.parse(e.EventTime)>r.end-300000));assert.equal(r.window.length,15)});
+test('incident threshold fires during the replay',()=>{assert.ok(D.events.some((_,i)=>CL.replay(D.events.slice(0,i+1)).alert))});
+test('pricing scenario leaves originals unchanged',()=>{const m=CL.metrics(D.payments),s=CL.scenario(D.payments,25);assert.equal(s.impact,Math.round(m.processed*25/10000));assert.equal(CL.scenario(D.payments,0).changedFees,m.fees);assert.equal(CL.metrics(D.payments).fees,m.fees)});
+test('same data bundled for offline browser',()=>{const vm=require('node:vm'),context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../dashboard/dist/data.js'),'utf8'),context);assert.equal(JSON.stringify(context.window.CLEARLEDGER),JSON.stringify(D))});

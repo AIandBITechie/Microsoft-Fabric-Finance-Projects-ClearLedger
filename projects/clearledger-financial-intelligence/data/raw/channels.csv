@@ -1,0 +1,4 @@
+ChannelKey,Channel,FeeBps,FixedFeeCents
+1,In person,175,30
+2,Online,235,30
+3,Partner API,210,30

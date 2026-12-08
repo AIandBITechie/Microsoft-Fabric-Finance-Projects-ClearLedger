@@ -1,0 +1,107 @@
+{
+  "properties": {
+    "parameters": {
+      "batch_id": {
+        "type": "string",
+        "defaultValue": "review_001"
+      }
+    },
+    "activities": [
+      {
+        "name": "BronzeSnapshot",
+        "type": "TridentNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30
+        },
+        "typeProperties": {
+          "notebookId": "REPLACE_NOTEBOOK_0_ID",
+          "workspaceId": "REPLACE_WORKSPACE_ID",
+          "parameters": {
+            "batch_id": {
+              "value": {
+                "value": "@pipeline().parameters.batch_id",
+                "type": "Expression"
+              },
+              "type": "string"
+            },
+            "project_path": {
+              "value": "/lakehouse/default/Files/clearledger_project",
+              "type": "string"
+            }
+          }
+        }
+      },
+      {
+        "name": "ValidatePublish",
+        "type": "TridentNotebook",
+        "dependsOn": [
+          {
+            "activity": "BronzeSnapshot",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30
+        },
+        "typeProperties": {
+          "notebookId": "REPLACE_NOTEBOOK_1_ID",
+          "workspaceId": "REPLACE_WORKSPACE_ID",
+          "parameters": {
+            "batch_id": {
+              "value": {
+                "value": "@pipeline().parameters.batch_id",
+                "type": "Expression"
+              },
+              "type": "string"
+            },
+            "project_path": {
+              "value": "/lakehouse/default/Files/clearledger_project",
+              "type": "string"
+            }
+          }
+        }
+      },
+      {
+        "name": "CashForecast",
+        "type": "TridentNotebook",
+        "dependsOn": [
+          {
+            "activity": "ValidatePublish",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30
+        },
+        "typeProperties": {
+          "notebookId": "REPLACE_NOTEBOOK_2_ID",
+          "workspaceId": "REPLACE_WORKSPACE_ID",
+          "parameters": {
+            "batch_id": {
+              "value": {
+                "value": "@pipeline().parameters.batch_id",
+                "type": "Expression"
+              },
+              "type": "string"
+            },
+            "project_path": {
+              "value": "/lakehouse/default/Files/clearledger_project",
+              "type": "string"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Captured": 15045,
+  "ProcessedCents": 1009111663,
+  "FeeCents": 21454817,
+  "ExpectedNetCents": 987656846,
+  "BankCreditCents": 957751192,
+  "ExpectedSettledCents": 957827317,
+  "VarianceCents": -76125,
+  "OutstandingCents": 29829529,
+  "OverdueCents": 133423,
+  "Settled": 14602,
+  "LateSettlement": 1780,
+  "Exception": 166,
+  "Attempts": 16120,
+  "RawRows": 16138,
+  "Quarantined": 6,
+  "Duplicates": 12,
+  "JournalDebits": 1987745277,
+  "JournalCredits": 1987745277
+}

@@ -1,0 +1,7 @@
+SourceRow,PaymentID,Reason
+16133,BAD001,invalid monetary values
+16134,BAD002,unknown dimension key
+16135,BAD003,unsupported currency
+16136,BAD004,Invalid isoformat string: 'not-a-date'
+16137,BAD005,invalid monetary values
+16138,BAD006,unknown status

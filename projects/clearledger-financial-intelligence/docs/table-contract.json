@@ -1,0 +1,66 @@
+{
+  "DataQuality": {
+    "Rule": "string",
+    "Rows": "int64"
+  },
+  "DimChannel": {
+    "ChannelKey": "int64",
+    "Channel": "string",
+    "FeeBps": "int64",
+    "FixedFeeCents": "int64"
+  },
+  "DimDate": {
+    "DateKey": "int64",
+    "Date": "dateTime",
+    "Month": "string",
+    "Weekday": "string"
+  },
+  "DimMerchant": {
+    "MerchantKey": "int64",
+    "Merchant": "string",
+    "Sector": "string",
+    "Region": "string"
+  },
+  "FactPayment": {
+    "PaymentID": "string",
+    "DateKey": "int64",
+    "MerchantKey": "int64",
+    "ChannelKey": "int64",
+    "Status": "string",
+    "Captured": "int64",
+    "AttemptCents": "int64",
+    "ProcessedCents": "int64",
+    "FeeCents": "int64",
+    "ExpectedNetCents": "int64",
+    "Settled": "int64",
+    "ExpectedSettledCents": "int64",
+    "BankCreditCents": "int64",
+    "VarianceCents": "int64",
+    "OutstandingCents": "int64",
+    "OverdueCents": "int64",
+    "DueDate": "dateTime",
+    "SettlementDate": "dateTime",
+    "LateSettlement": "int64",
+    "Exception": "int64",
+    "ReviewReason": "string"
+  },
+  "Forecast": {
+    "Date": "dateTime",
+    "ActualCents": "int64",
+    "PredictedCents": "int64",
+    "Phase": "string"
+  },
+  "Journal": {
+    "JournalID": "string",
+    "PaymentID": "string",
+    "JournalDate": "dateTime",
+    "Account": "string",
+    "DebitCents": "int64",
+    "CreditCents": "int64"
+  },
+  "Quarantine": {
+    "SourceRow": "int64",
+    "PaymentID": "string",
+    "Reason": "string"
+  }
+}

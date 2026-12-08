@@ -1,0 +1,810 @@
+{
+  "name": "ClearLedger",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "DataQuality",
+        "columns": [
+          {
+            "name": "Rule",
+            "dataType": "string",
+            "sourceColumn": "Rule",
+            "summarizeBy": "none",
+            "lineageTag": "ab119c45-ae0a-5eb8-b2d3-f0bc181b3a46"
+          },
+          {
+            "name": "Rows",
+            "dataType": "int64",
+            "sourceColumn": "Rows",
+            "summarizeBy": "none",
+            "lineageTag": "23ddd49f-6878-5eeb-9d3a-eb8158a6f25e"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DataQuality",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = if SourceMode = \"Fabric\" then Sql.Database(FabricServer,FabricDatabase){[Schema=\"dbo\",Item=\"dataquality\"]}[Data]",
+                "          else Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"/DataQuality.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),",
+                "    Normalized = Raw,",
+                "    Typed = Table.TransformColumnTypes(Normalized,{{\"Rule\", type text}, {\"Rows\", Int64.Type}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimChannel",
+        "columns": [
+          {
+            "name": "ChannelKey",
+            "dataType": "int64",
+            "sourceColumn": "ChannelKey",
+            "summarizeBy": "none",
+            "lineageTag": "9f3b14d3-db1b-5093-8da0-661bdde60445",
+            "isHidden": true
+          },
+          {
+            "name": "Channel",
+            "dataType": "string",
+            "sourceColumn": "Channel",
+            "summarizeBy": "none",
+            "lineageTag": "daebf226-0e92-56eb-a182-8d4ccd41b184"
+          },
+          {
+            "name": "FeeBps",
+            "dataType": "int64",
+            "sourceColumn": "FeeBps",
+            "summarizeBy": "none",
+            "lineageTag": "4e40e6c1-6941-53bc-bb38-8876657cfd47"
+          },
+          {
+            "name": "FixedFeeCents",
+            "dataType": "int64",
+            "sourceColumn": "FixedFeeCents",
+            "summarizeBy": "none",
+            "lineageTag": "61b315b3-0bfc-5aae-be8d-a105f2487ebd",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimChannel",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = if SourceMode = \"Fabric\" then Sql.Database(FabricServer,FabricDatabase){[Schema=\"dbo\",Item=\"dimchannel\"]}[Data]",
+                "          else Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"/DimChannel.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),",
+                "    Normalized = Raw,",
+                "    Typed = Table.TransformColumnTypes(Normalized,{{\"ChannelKey\", Int64.Type}, {\"Channel\", type text}, {\"FeeBps\", Int64.Type}, {\"FixedFeeCents\", Int64.Type}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDate",
+        "columns": [
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "summarizeBy": "none",
+            "lineageTag": "77fc53be-14cf-54da-87fa-0b580fe5aeac",
+            "isHidden": true
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "lineageTag": "50a97d96-2e4b-5b29-a190-72d46c373821",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "lineageTag": "7a8d6450-0d74-50fd-8fd8-5c7cdf03005c"
+          },
+          {
+            "name": "Weekday",
+            "dataType": "string",
+            "sourceColumn": "Weekday",
+            "summarizeBy": "none",
+            "lineageTag": "a04095e9-bb3d-5f3b-bb50-215a370ae06b"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimDate",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = if SourceMode = \"Fabric\" then Sql.Database(FabricServer,FabricDatabase){[Schema=\"dbo\",Item=\"dimdate\"]}[Data]",
+                "          else Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"/DimDate.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),",
+                "    Normalized = Table.ReplaceValue(Raw,\"\",null,Replacer.ReplaceValue,{\"Date\"}),",
+                "    Typed = Table.TransformColumnTypes(Normalized,{{\"DateKey\", Int64.Type}, {\"Date\", type date}, {\"Month\", type text}, {\"Weekday\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimMerchant",
+        "columns": [
+          {
+            "name": "MerchantKey",
+            "dataType": "int64",
+            "sourceColumn": "MerchantKey",
+            "summarizeBy": "none",
+            "lineageTag": "132bf49b-fb3b-5a92-8650-7d919875f6d4",
+            "isHidden": true
+          },
+          {
+            "name": "Merchant",
+            "dataType": "string",
+            "sourceColumn": "Merchant",
+            "summarizeBy": "none",
+            "lineageTag": "3fb3dc55-0785-5ca3-b5ea-62288453eec7"
+          },
+          {
+            "name": "Sector",
+            "dataType": "string",
+            "sourceColumn": "Sector",
+            "summarizeBy": "none",
+            "lineageTag": "ea6fb043-1337-5270-bd5e-856162c5bc04"
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "sourceColumn": "Region",
+            "summarizeBy": "none",
+            "lineageTag": "6b0f38ed-24ae-55a8-a508-a3955079549a"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimMerchant",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = if SourceMode = \"Fabric\" then Sql.Database(FabricServer,FabricDatabase){[Schema=\"dbo\",Item=\"dimmerchant\"]}[Data]",
+                "          else Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"/DimMerchant.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),",
+                "    Normalized = Raw,",
+                "    Typed = Table.TransformColumnTypes(Normalized,{{\"MerchantKey\", Int64.Type}, {\"Merchant\", type text}, {\"Sector\", type text}, {\"Region\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactPayment",
+        "columns": [
+          {
+            "name": "PaymentID",
+            "dataType": "string",
+            "sourceColumn": "PaymentID",
+            "summarizeBy": "none",
+            "lineageTag": "6933ff2a-3e8b-5db7-a47d-8e25480eb5d7"
+          },
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "summarizeBy": "none",
+            "lineageTag": "4dd134ba-2167-5605-a945-58687ce80622",
+            "isHidden": true
+          },
+          {
+            "name": "MerchantKey",
+            "dataType": "int64",
+            "sourceColumn": "MerchantKey",
+            "summarizeBy": "none",
+            "lineageTag": "f9db4bec-6dd7-59e8-83c2-5cd67aa62b3c",
+            "isHidden": true
+          },
+          {
+            "name": "ChannelKey",
+            "dataType": "int64",
+            "sourceColumn": "ChannelKey",
+            "summarizeBy": "none",
+            "lineageTag": "d2cc03bd-6e47-504b-8748-53b4b331f261",
+            "isHidden": true
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none",
+            "lineageTag": "2456cb81-23b1-5203-8655-266c38248af4"
+          },
+          {
+            "name": "Captured",
+            "dataType": "int64",
+            "sourceColumn": "Captured",
+            "summarizeBy": "none",
+            "lineageTag": "0175f8f2-1688-569f-926b-1d81042bae20"
+          },
+          {
+            "name": "AttemptCents",
+            "dataType": "int64",
+            "sourceColumn": "AttemptCents",
+            "summarizeBy": "none",
+            "lineageTag": "21ab2318-626c-5103-84ba-5eb62c4d12fe",
+            "isHidden": true
+          },
+          {
+            "name": "ProcessedCents",
+            "dataType": "int64",
+            "sourceColumn": "ProcessedCents",
+            "summarizeBy": "none",
+            "lineageTag": "423123a0-722b-5cf7-8de1-c8e667842a9a",
+            "isHidden": true
+          },
+          {
+            "name": "FeeCents",
+            "dataType": "int64",
+            "sourceColumn": "FeeCents",
+            "summarizeBy": "none",
+            "lineageTag": "0df0b0df-e5c1-5a0a-a608-49910917100a",
+            "isHidden": true
+          },
+          {
+            "name": "ExpectedNetCents",
+            "dataType": "int64",
+            "sourceColumn": "ExpectedNetCents",
+            "summarizeBy": "none",
+            "lineageTag": "5055894d-0c12-5079-8b52-1e47d86f34e8",
+            "isHidden": true
+          },
+          {
+            "name": "Settled",
+            "dataType": "int64",
+            "sourceColumn": "Settled",
+            "summarizeBy": "none",
+            "lineageTag": "db199f76-e59d-5578-9ea6-c1015eaad109"
+          },
+          {
+            "name": "ExpectedSettledCents",
+            "dataType": "int64",
+            "sourceColumn": "ExpectedSettledCents",
+            "summarizeBy": "none",
+            "lineageTag": "62b367cf-f844-56d7-8fc1-c31b5e2591b0",
+            "isHidden": true
+          },
+          {
+            "name": "BankCreditCents",
+            "dataType": "int64",
+            "sourceColumn": "BankCreditCents",
+            "summarizeBy": "none",
+            "lineageTag": "1dd95e62-2ebb-5876-bf8e-13e6ab623f45",
+            "isHidden": true
+          },
+          {
+            "name": "VarianceCents",
+            "dataType": "int64",
+            "sourceColumn": "VarianceCents",
+            "summarizeBy": "none",
+            "lineageTag": "4209978d-8a78-5ca9-a5f2-3a97f9e30f0a",
+            "isHidden": true
+          },
+          {
+            "name": "OutstandingCents",
+            "dataType": "int64",
+            "sourceColumn": "OutstandingCents",
+            "summarizeBy": "none",
+            "lineageTag": "9b0afd58-49e2-5e32-83ec-a41395be3f71",
+            "isHidden": true
+          },
+          {
+            "name": "OverdueCents",
+            "dataType": "int64",
+            "sourceColumn": "OverdueCents",
+            "summarizeBy": "none",
+            "lineageTag": "292efc8c-3c27-5178-a641-a6e542d2895a",
+            "isHidden": true
+          },
+          {
+            "name": "DueDate",
+            "dataType": "dateTime",
+            "sourceColumn": "DueDate",
+            "summarizeBy": "none",
+            "lineageTag": "c42ef1db-0dd4-5de9-8a9f-9593d012cdc9",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "SettlementDate",
+            "dataType": "dateTime",
+            "sourceColumn": "SettlementDate",
+            "summarizeBy": "none",
+            "lineageTag": "6964da0d-b110-5157-af45-d96dec385742",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "LateSettlement",
+            "dataType": "int64",
+            "sourceColumn": "LateSettlement",
+            "summarizeBy": "none",
+            "lineageTag": "d8edf6b0-0126-5bdb-8db8-1b211d5b587f"
+          },
+          {
+            "name": "Exception",
+            "dataType": "int64",
+            "sourceColumn": "Exception",
+            "summarizeBy": "none",
+            "lineageTag": "466f874c-434c-5ff3-bf01-b0642a88f5dc"
+          },
+          {
+            "name": "ReviewReason",
+            "dataType": "string",
+            "sourceColumn": "ReviewReason",
+            "summarizeBy": "none",
+            "lineageTag": "baa8aeed-38aa-5268-b95e-ba17b835b4a2"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactPayment",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = if SourceMode = \"Fabric\" then Sql.Database(FabricServer,FabricDatabase){[Schema=\"dbo\",Item=\"factpayment\"]}[Data]",
+                "          else Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"/FactPayment.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),",
+                "    Normalized = Table.ReplaceValue(Raw,\"\",null,Replacer.ReplaceValue,{\"DueDate\",\"SettlementDate\"}),",
+                "    Typed = Table.TransformColumnTypes(Normalized,{{\"PaymentID\", type text}, {\"DateKey\", Int64.Type}, {\"MerchantKey\", Int64.Type}, {\"ChannelKey\", Int64.Type}, {\"Status\", type text}, {\"Captured\", Int64.Type}, {\"AttemptCents\", Int64.Type}, {\"ProcessedCents\", Int64.Type}, {\"FeeCents\", Int64.Type}, {\"ExpectedNetCents\", Int64.Type}, {\"Settled\", Int64.Type}, {\"ExpectedSettledCents\", Int64.Type}, {\"BankCreditCents\", Int64.Type}, {\"VarianceCents\", Int64.Type}, {\"OutstandingCents\", Int64.Type}, {\"OverdueCents\", Int64.Type}, {\"DueDate\", type date}, {\"SettlementDate\", type date}, {\"LateSettlement\", Int64.Type}, {\"Exception\", Int64.Type}, {\"ReviewReason\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Attempts",
+            "expression": "COUNTROWS(FactPayment)",
+            "formatString": "#,0",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Captured Payments",
+            "expression": "SUM(FactPayment[Captured])",
+            "formatString": "#,0",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Capture Rate",
+            "expression": "DIVIDE([Captured Payments], [Attempts])",
+            "formatString": "0.0%",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Captured Volume",
+            "expression": "DIVIDE(SUM(FactPayment[ProcessedCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Processing Fees",
+            "expression": "DIVIDE(SUM(FactPayment[FeeCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Effective Fee Rate",
+            "expression": "DIVIDE([Processing Fees],[Captured Volume])",
+            "formatString": "0.00%",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Expected Net Receipts",
+            "expression": "DIVIDE(SUM(FactPayment[ExpectedNetCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Expected Settled",
+            "expression": "DIVIDE(SUM(FactPayment[ExpectedSettledCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Cash Received",
+            "expression": "DIVIDE(SUM(FactPayment[BankCreditCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Outstanding Net",
+            "expression": "DIVIDE(SUM(FactPayment[OutstandingCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Overdue Net",
+            "expression": "DIVIDE(SUM(FactPayment[OverdueCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Bank Difference",
+            "expression": "DIVIDE(SUM(FactPayment[VarianceCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Bank Exceptions",
+            "expression": "SUM(FactPayment[Exception])",
+            "formatString": "#,0",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Settled Payments",
+            "expression": "SUM(FactPayment[Settled])",
+            "formatString": "#,0",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "On Time Settlement",
+            "expression": "IF([Settled Payments]>0,1-DIVIDE(SUM(FactPayment[LateSettlement]),[Settled Payments]))",
+            "formatString": "0.0%",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Reconciliation Residual",
+            "expression": "DIVIDE(SUMX(FactPayment,FactPayment[ProcessedCents]-FactPayment[FeeCents]-FactPayment[OutstandingCents]+FactPayment[VarianceCents]-FactPayment[BankCreditCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Active Merchants",
+            "expression": "DISTINCTCOUNT(FactPayment[MerchantKey])",
+            "formatString": "#,0",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Average Captured Ticket",
+            "expression": "DIVIDE([Captured Volume],[Captured Payments])",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Scenario Fee Change",
+            "expression": "[Captured Volume]*SELECTEDVALUE(FeeScenario[BasisPoints],0)/10000",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Scenario Total Fees",
+            "expression": "[Processing Fees]+[Scenario Fee Change]",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Forecast Cash",
+            "expression": "DIVIDE(SUM(Forecast[PredictedCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Actual Validation Cash",
+            "expression": "IF(SELECTEDVALUE(Forecast[Phase])=\"Validation\",DIVIDE(SUM(Forecast[ActualCents]),100))",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          },
+          {
+            "name": "Journal Imbalance",
+            "expression": "DIVIDE(SUM(Journal[DebitCents])-SUM(Journal[CreditCents]),100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "displayFolder": "Finance desk",
+            "description": "See docs/metric-contract.md. Money stored in cents; measures show dollars."
+          }
+        ]
+      },
+      {
+        "name": "Forecast",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "lineageTag": "13356716-9239-502a-905c-bbeee3ec3db3",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "ActualCents",
+            "dataType": "int64",
+            "sourceColumn": "ActualCents",
+            "summarizeBy": "none",
+            "lineageTag": "e564a4ca-a378-5453-93b4-d3bf7de2edd0",
+            "isHidden": true
+          },
+          {
+            "name": "PredictedCents",
+            "dataType": "int64",
+            "sourceColumn": "PredictedCents",
+            "summarizeBy": "none",
+            "lineageTag": "f183c1ae-68fe-5404-8d02-3c971f18cae8",
+            "isHidden": true
+          },
+          {
+            "name": "Phase",
+            "dataType": "string",
+            "sourceColumn": "Phase",
+            "summarizeBy": "none",
+            "lineageTag": "d939eb6e-9f88-5f09-8cd2-077c272154b1"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Forecast",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = if SourceMode = \"Fabric\" then Sql.Database(FabricServer,FabricDatabase){[Schema=\"dbo\",Item=\"forecast\"]}[Data]",
+                "          else Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"/Forecast.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),",
+                "    Normalized = Table.ReplaceValue(Raw,\"\",null,Replacer.ReplaceValue,{\"Date\"}),",
+                "    Typed = Table.TransformColumnTypes(Normalized,{{\"Date\", type date}, {\"ActualCents\", Int64.Type}, {\"PredictedCents\", Int64.Type}, {\"Phase\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Journal",
+        "columns": [
+          {
+            "name": "JournalID",
+            "dataType": "string",
+            "sourceColumn": "JournalID",
+            "summarizeBy": "none",
+            "lineageTag": "157a965a-3ebc-52fb-a1e5-2cdc8fee285c"
+          },
+          {
+            "name": "PaymentID",
+            "dataType": "string",
+            "sourceColumn": "PaymentID",
+            "summarizeBy": "none",
+            "lineageTag": "2b67e2ec-34be-55fb-8b41-4ee917df58a2"
+          },
+          {
+            "name": "JournalDate",
+            "dataType": "dateTime",
+            "sourceColumn": "JournalDate",
+            "summarizeBy": "none",
+            "lineageTag": "9fd7fa6d-b4d4-5c44-92d2-3f5871359eee",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "Account",
+            "dataType": "string",
+            "sourceColumn": "Account",
+            "summarizeBy": "none",
+            "lineageTag": "46033377-0e6e-502c-b2df-2065e0319c09"
+          },
+          {
+            "name": "DebitCents",
+            "dataType": "int64",
+            "sourceColumn": "DebitCents",
+            "summarizeBy": "none",
+            "lineageTag": "efe3c3bc-e367-568e-b2bf-0a5db876976a",
+            "isHidden": true
+          },
+          {
+            "name": "CreditCents",
+            "dataType": "int64",
+            "sourceColumn": "CreditCents",
+            "summarizeBy": "none",
+            "lineageTag": "c2d88035-a463-5196-98f4-ec69040ad907",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Journal",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = if SourceMode = \"Fabric\" then Sql.Database(FabricServer,FabricDatabase){[Schema=\"dbo\",Item=\"journal\"]}[Data]",
+                "          else Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"/Journal.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),",
+                "    Normalized = Table.ReplaceValue(Raw,\"\",null,Replacer.ReplaceValue,{\"JournalDate\"}),",
+                "    Typed = Table.TransformColumnTypes(Normalized,{{\"JournalID\", type text}, {\"PaymentID\", type text}, {\"JournalDate\", type date}, {\"Account\", type text}, {\"DebitCents\", Int64.Type}, {\"CreditCents\", Int64.Type}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Quarantine",
+        "columns": [
+          {
+            "name": "SourceRow",
+            "dataType": "int64",
+            "sourceColumn": "SourceRow",
+            "summarizeBy": "none",
+            "lineageTag": "3eaf4e68-6f6a-55ab-8fe4-41696ff098c4"
+          },
+          {
+            "name": "PaymentID",
+            "dataType": "string",
+            "sourceColumn": "PaymentID",
+            "summarizeBy": "none",
+            "lineageTag": "14177305-e23a-5763-b27b-5f5e9e6567b6"
+          },
+          {
+            "name": "Reason",
+            "dataType": "string",
+            "sourceColumn": "Reason",
+            "summarizeBy": "none",
+            "lineageTag": "c0305bd5-7e91-546a-82f3-b0a6a501e918"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Quarantine",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = if SourceMode = \"Fabric\" then Sql.Database(FabricServer,FabricDatabase){[Schema=\"dbo\",Item=\"quarantine\"]}[Data]",
+                "          else Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"/Quarantine.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),",
+                "    Normalized = Raw,",
+                "    Typed = Table.TransformColumnTypes(Normalized,{{\"SourceRow\", Int64.Type}, {\"PaymentID\", type text}, {\"Reason\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FeeScenario",
+        "columns": [
+          {
+            "name": "BasisPoints",
+            "dataType": "int64",
+            "sourceColumn": "BasisPoints",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FeeScenario",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Values = Table.FromList(List.Numbers(-50,21,5),Splitter.SplitByNothing(),{\"BasisPoints\"}), Typed=Table.TransformColumnTypes(Values,{{\"BasisPoints\",Int64.Type}}) in Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "expression": "\"C:/ClearLedger/data/gold\" meta [IsParameterQuery=true,Type=\"Text\",IsParameterQueryRequired=true]"
+      },
+      {
+        "name": "SourceMode",
+        "kind": "m",
+        "expression": "\"Local\" meta [IsParameterQuery=true,Type=\"Text\",IsParameterQueryRequired=true]"
+      },
+      {
+        "name": "FabricServer",
+        "kind": "m",
+        "expression": "\"REPLACE_WITH_WAREHOUSE_SQL_ENDPOINT\" meta [IsParameterQuery=true,Type=\"Text\",IsParameterQueryRequired=true]"
+      },
+      {
+        "name": "FabricDatabase",
+        "kind": "m",
+        "expression": "\"clearledger_wh\" meta [IsParameterQuery=true,Type=\"Text\",IsParameterQueryRequired=true]"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "0049d7ac-ec4e-581f-bedf-c38412e1b893",
+        "fromTable": "FactPayment",
+        "fromColumn": "DateKey",
+        "toTable": "DimDate",
+        "toColumn": "DateKey",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "498623dd-8cb1-524c-94e6-ce4d40d25bb9",
+        "fromTable": "FactPayment",
+        "fromColumn": "MerchantKey",
+        "toTable": "DimMerchant",
+        "toColumn": "MerchantKey",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "6a261490-962b-5f0a-8dd0-728df4d11f30",
+        "fromTable": "FactPayment",
+        "fromColumn": "ChannelKey",
+        "toTable": "DimChannel",
+        "toColumn": "ChannelKey",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ],
+    "roles": [
+      {
+        "name": "SouthRegionExample",
+        "modelPermission": "read",
+        "tablePermissions": [
+          {
+            "name": "DimMerchant",
+            "filterExpression": "[Region] = \"South\""
+          },
+          {
+            "name": "Forecast",
+            "filterExpression": "FALSE()"
+          },
+          {
+            "name": "Journal",
+            "filterExpression": "FALSE()"
+          },
+          {
+            "name": "Quarantine",
+            "filterExpression": "FALSE()"
+          },
+          {
+            "name": "DataQuality",
+            "filterExpression": "FALSE()"
+          }
+        ]
+      }
+    ]
+  }
+}

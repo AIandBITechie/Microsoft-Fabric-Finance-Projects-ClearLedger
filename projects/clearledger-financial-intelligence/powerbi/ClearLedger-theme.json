@@ -1,0 +1,13 @@
+{
+  "name": "ClearLedger",
+  "dataColors": [
+    "#006E68",
+    "#BC7137",
+    "#244252",
+    "#84CDB4",
+    "#AE3940"
+  ],
+  "background": "#F3F6F8",
+  "foreground": "#183143",
+  "tableAccent": "#006E68"
+}

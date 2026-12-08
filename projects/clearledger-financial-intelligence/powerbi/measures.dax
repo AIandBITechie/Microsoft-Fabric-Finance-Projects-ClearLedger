@@ -1,0 +1,68 @@
+Attempts =
+COUNTROWS(FactPayment)
+
+Captured Payments =
+SUM(FactPayment[Captured])
+
+Capture Rate =
+DIVIDE([Captured Payments], [Attempts])
+
+Captured Volume =
+DIVIDE(SUM(FactPayment[ProcessedCents]),100)
+
+Processing Fees =
+DIVIDE(SUM(FactPayment[FeeCents]),100)
+
+Effective Fee Rate =
+DIVIDE([Processing Fees],[Captured Volume])
+
+Expected Net Receipts =
+DIVIDE(SUM(FactPayment[ExpectedNetCents]),100)
+
+Expected Settled =
+DIVIDE(SUM(FactPayment[ExpectedSettledCents]),100)
+
+Cash Received =
+DIVIDE(SUM(FactPayment[BankCreditCents]),100)
+
+Outstanding Net =
+DIVIDE(SUM(FactPayment[OutstandingCents]),100)
+
+Overdue Net =
+DIVIDE(SUM(FactPayment[OverdueCents]),100)
+
+Bank Difference =
+DIVIDE(SUM(FactPayment[VarianceCents]),100)
+
+Bank Exceptions =
+SUM(FactPayment[Exception])
+
+Settled Payments =
+SUM(FactPayment[Settled])
+
+On Time Settlement =
+IF([Settled Payments]>0,1-DIVIDE(SUM(FactPayment[LateSettlement]),[Settled Payments]))
+
+Reconciliation Residual =
+DIVIDE(SUMX(FactPayment,FactPayment[ProcessedCents]-FactPayment[FeeCents]-FactPayment[OutstandingCents]+FactPayment[VarianceCents]-FactPayment[BankCreditCents]),100)
+
+Active Merchants =
+DISTINCTCOUNT(FactPayment[MerchantKey])
+
+Average Captured Ticket =
+DIVIDE([Captured Volume],[Captured Payments])
+
+Scenario Fee Change =
+[Captured Volume]*SELECTEDVALUE(FeeScenario[BasisPoints],0)/10000
+
+Scenario Total Fees =
+[Processing Fees]+[Scenario Fee Change]
+
+Forecast Cash =
+DIVIDE(SUM(Forecast[PredictedCents]),100)
+
+Actual Validation Cash =
+IF(SELECTEDVALUE(Forecast[Phase])="Validation",DIVIDE(SUM(Forecast[ActualCents]),100))
+
+Journal Imbalance =
+DIVIDE(SUM(Journal[DebitCents])-SUM(Journal[CreditCents]),100)

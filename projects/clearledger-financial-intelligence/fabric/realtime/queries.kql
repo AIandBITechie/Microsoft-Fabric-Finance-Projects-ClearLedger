@@ -1,0 +1,28 @@
+// Execute management commands individually in a Fabric KQL queryset.
+.create table PaymentEvents (EventID:string, EventTime:datetime, ReceivedTime:datetime, Channel:string, Status:string, AmountCents:long, LatencyMs:long)
+
+.create table PaymentEvents ingestion json mapping 'PaymentEventMapping' '[{"column":"EventID","path":"$.EventID"},{"column":"EventTime","path":"$.EventTime"},{"column":"ReceivedTime","path":"$.ReceivedTime"},{"column":"Channel","path":"$.Channel"},{"column":"Status","path":"$.Status"},{"column":"AmountCents","path":"$.AmountCents"},{"column":"LatencyMs","path":"$.LatencyMs"}]'
+
+// Historical replay: anchor to the maximum event timestamp, NOT now().
+// Seeded duplicates have identical payloads. Production conflicting IDs need a source version policy.
+let Dedup = materialize(PaymentEvents | summarize arg_max(ReceivedTime, *) by EventID);
+let EndTime = toscalar(Dedup | summarize max(EventTime));
+Dedup
+| where EventTime > EndTime - 5m and EventTime <= EndTime
+| summarize Attempts=count(), Declined=countif(Status == 'Declined'), P95LatencyMs=percentile(LatencyMs,95)
+| extend DeclineRate=iff(Attempts>0,todouble(Declined)/Attempts,real(null))
+| extend NeedsReview=Attempts>=10 and DeclineRate>=0.20
+
+// Channel-level incident review; this uses the same event-time window.
+let Dedup = materialize(PaymentEvents | summarize arg_max(ReceivedTime, *) by EventID);
+let EndTime = toscalar(Dedup | summarize max(EventTime));
+Dedup | where EventTime > EndTime-5m and EventTime <= EndTime
+| summarize Attempts=count(), Declined=countif(Status=='Declined'), P95LatencyMs=percentile(LatencyMs,95) by Channel
+| extend DeclineRate=todouble(Declined)/Attempts
+
+// Whole-stream delivery control. Identical replay sends should not increase UniqueEvents.
+PaymentEvents | summarize Arrivals=count(), UniqueEvents=dcount(EventID,4)
+| extend DuplicateArrivals=Arrivals-UniqueEvents
+
+// For exact audit totals (dcount is approximate in general), use this exact distinct query instead.
+PaymentEvents | summarize by EventID | count
